@@ -20,7 +20,7 @@ Minecraft 1.7.10 и Forge 10.13.4.1614 указаны в архиве. Оба з
 
 ### Локальный профиль для ошибки метаданных
 
-Если оба зеркала дают ту же ошибку, скачай набор восстановления и распакуй весь архив в отдельную папку. [Набор для Pinecone MC](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Recovery-v2.zip)
+Если оба зеркала дают ту же ошибку, скачай набор восстановления и распакуй весь архив в отдельную папку. [Набор для Pinecone MC](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Recovery-v3.zip)
 
 1. Запусти в распакованной папке `Prepare-WinterChronicles.cmd`. Он скачает 33 зависимости с CDN CurseForge и сайта автора CodeChickenLib, сверит размеры и SHA-512 и создаст `WinterChronicles-0.5.1-Pinecone-READY.zip`.
 2. В Pinecone MC выбери «Добавить экземпляр» → «Импорт» и укажи получившийся `READY.zip`. Затем запусти новый экземпляр WinterChronicles под Java 8 x64.
@@ -28,6 +28,10 @@ Minecraft 1.7.10 и Forge 10.13.4.1614 указаны в архиве. Оба з
 Если первая версия набора остановилась на BiblioCraft, замени `prepare.ps1` в уже распакованной папке и снова запусти `Prepare-WinterChronicles.cmd`. Скрипт продолжит загрузку, используя проверенные файлы из `downloads`. [Обновлённый prepare.ps1](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/tools/pinecone-recovery/prepare.ps1)
 
 В новом профиле уже находятся локальные описания Minecraft 1.7.10, Forge 10.13.4.1614 и LWJGL 2 из зеркала Pinecone. На первом старте лаунчер скачает файлы игры и библиотеки. Старые экземпляры и общие настройки лаунчера сохраняются.
+
+### Тайм-аут на `log4j-api` и `log4j-core` с ElyPrism
+
+Для экземпляра, импортированного из Recovery v1 или v2, нажми Abort в окне ошибки и открой папку WinterChronicles из лаунчера. Найди каталог, в котором лежат `mmc-pack.json` и `patches`. Если открылась `.minecraft`, поднимись на один уровень. Закрой Pinecone MC, распакуй ZIP в этот каталог с заменой `patches/net.minecraft.json` и снова запусти тот же экземпляр. Исправление меняет только адреса двух библиотек на сервер файлов Prism Launcher. В Recovery v3 эти адреса уже обновлены. [Исправление для существующего экземпляра](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Log4j-Fix.zip)
 
 ## Импорт в CurseForge на Windows
 1. Скачай профиль WinterChronicles-0.5.1-alpha.zip из чата или собери его по инструкции ниже. Архив исходников GitHub не подходит для импорта.

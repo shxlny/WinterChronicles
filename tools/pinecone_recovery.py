@@ -14,7 +14,13 @@ COMPONENTS = (
     ('net.minecraftforge', '10.13.4.1614', 'ab431a472e8195aeaf34c7a4e1243ba1da8c143f56599a0d7a2b03cbdd38f23b'),
 )
 SOURCE = Path(__file__).with_name('pinecone-recovery')
-OUT = DEST.with_name(DEST.stem + '-Recovery-v2.zip')
+OUT = DEST.with_name(DEST.stem + '-Recovery-v3.zip')
+LOG4J_FIX = DEST.with_name(DEST.stem + '-Log4j-Fix.zip')
+LOG4J_LIBRARIES = {
+    'org.apache.logging.log4j:log4j-api:2.0-beta9-fixed',
+    'org.apache.logging.log4j:log4j-core:2.0-beta9-fixed',
+}
+MINECRAFT_PATCH = 'patches/net.minecraft.json'
 
 
 def write(archive, name, data):
@@ -33,6 +39,17 @@ def build_recovery():
             patch = json.loads(data)
             if (patch['uid'], patch['version']) != (uid, version):
                 raise ValueError(f'Incorrect component: {uid}')
+            if uid == 'net.minecraft':
+                for library in patch['libraries']:
+                    if library['name'] in LOG4J_LIBRARIES:
+                        artifact = library['downloads']['artifact']
+                        artifact['url'] = artifact['url'].replace(
+                            'https://elyprismlauncher.github.io/files/maven/',
+                            'https://files.prismlauncher.org/maven/',
+                        )
+                data = json.dumps(patch, indent=2).encode('utf-8')
+                with ZipFile(LOG4J_FIX, 'w') as fix:
+                    write(fix, MINECRAFT_PATCH, data)
             components.append({'uid': uid, 'version': version, 'important': uid == 'net.minecraft'})
             write(profile, f'patches/{uid}.json', data)
         write(profile, 'mmc-pack.json', json.dumps({'formatVersion': 1, 'components': components}, indent=2))
@@ -48,6 +65,7 @@ def build_recovery():
         write(kit, 'Prepare-WinterChronicles.cmd', cmd.replace(b'\n', b'\r\n'))
         write(kit, 'prepare.ps1', (SOURCE / 'prepare.ps1').read_bytes())
     print(OUT)
+    print(LOG4J_FIX)
 
 
 if __name__ == '__main__':
