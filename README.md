@@ -31,7 +31,9 @@ Minecraft 1.7.10 и Forge 10.13.4.1614 указаны в архиве. Оба з
 
 ### Тайм-аут на `log4j-api` и `log4j-core` с ElyPrism
 
-Для экземпляра, импортированного из Recovery v1 или v2, нажми Abort в окне ошибки и открой папку WinterChronicles из лаунчера. Найди каталог, в котором лежат `mmc-pack.json` и `patches`. Если открылась `.minecraft`, поднимись на один уровень. Закрой Pinecone MC, распакуй ZIP в этот каталог с заменой `patches/net.minecraft.json` и снова запусти тот же экземпляр. Исправление меняет только адреса двух библиотек на сервер файлов Prism Launcher. В Recovery v3 эти адреса уже обновлены. [Исправление для существующего экземпляра](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Log4j-Fix.zip)
+Нажми Abort и открой папку экземпляра WinterChronicles из лаунчера. Найди каталог с `mmc-pack.json` и папкой `patches`. Если открылась `.minecraft`, поднимись на один уровень. Закрой Pinecone MC, скопируй из ZIP в каталог экземпляра папки `libraries` и `patches` и подтверди замену `patches/net.minecraft.json`. Запусти тот же экземпляр. Pinecone загрузит оба JAR Log4j с диска. [Автономное исправление](https://github.com/shxlny/WinterChronicles/releases/download/pinecone-log4j-offline-0.5.1/WinterChronicles-0.5.1-alpha-PineconeMC-Log4j-Offline.zip)
+
+Для повторной сборки исправления запусти `py -3 tools/pinecone_recovery.py --offline-log4j`. Скрипт загружает две версии `2.0-beta9-fixed` с Prism Launcher, сверяет SHA-256 и добавляет лицензии и уведомления из исходных JAR.
 
 ## Импорт в CurseForge на Windows
 1. Скачай профиль WinterChronicles-0.5.1-alpha.zip из чата или собери его по инструкции ниже. Архив исходников GitHub не подходит для импорта.

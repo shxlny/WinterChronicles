@@ -1,10 +1,11 @@
 """Build a recovery kit with local components and a download manifest."""
+import argparse
 import json
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from io import BytesIO
 
-from mod import fetch
+from mod import CACHE, fetch
 from pinecone import DEST
 
 META = 'https://pineconemc.github.io/meta/v1'
@@ -16,9 +17,10 @@ COMPONENTS = (
 SOURCE = Path(__file__).with_name('pinecone-recovery')
 OUT = DEST.with_name(DEST.stem + '-Recovery-v3.zip')
 LOG4J_FIX = DEST.with_name(DEST.stem + '-Log4j-Fix.zip')
+OFFLINE_LOG4J_FIX = DEST.with_name(DEST.stem + '-Log4j-Offline.zip')
 LOG4J_LIBRARIES = {
-    'org.apache.logging.log4j:log4j-api:2.0-beta9-fixed',
-    'org.apache.logging.log4j:log4j-core:2.0-beta9-fixed',
+    'org.apache.logging.log4j:log4j-api:2.0-beta9-fixed': '6370787096a14772972457e929aa07ed1b2e0ee83240396ce5165f5feeef377c',
+    'org.apache.logging.log4j:log4j-core:2.0-beta9-fixed': 'd08db205b0f5712cf3ae79766672e2daf7a9cf13304ea4ccb9fe7f23c92a200b',
 }
 MINECRAFT_PATCH = 'patches/net.minecraft.json'
 
@@ -29,25 +31,55 @@ def write(archive, name, data):
     archive.writestr(entry, data)
 
 
+def load_component(uid, version, digest):
+    data = fetch(f'pinecone-{uid}-{version}.json', f'{META}/{uid}/{version}.json', digest).read_bytes()
+    patch = json.loads(data)
+    if (patch['uid'], patch['version']) != (uid, version):
+        raise ValueError(f'Incorrect component: {uid}')
+    if uid == 'net.minecraft':
+        for library in patch['libraries']:
+            if library['name'] in LOG4J_LIBRARIES:
+                artifact = library['downloads']['artifact']
+                artifact['url'] = artifact['url'].replace(
+                    'https://elyprismlauncher.github.io/files/maven/',
+                    'https://files.prismlauncher.org/maven/',
+                )
+        data = json.dumps(patch, indent=2).encode('utf-8')
+    return data
+
+
+def build_offline_log4j_fix():
+    CACHE.mkdir(exist_ok=True)
+    OFFLINE_LOG4J_FIX.parent.mkdir(exist_ok=True)
+    minecraft = next(component for component in COMPONENTS if component[0] == 'net.minecraft')
+    patch = json.loads(load_component(*minecraft))
+    libraries = {lib['name']: lib for lib in patch['libraries'] if lib['name'] in LOG4J_LIBRARIES}
+    files = {}
+    for name, digest in LOG4J_LIBRARIES.items():
+        library = libraries[name]
+        artifact = library['downloads']['artifact']
+        filename = artifact['url'].rsplit('/', 1)[1]
+        data = fetch(filename, artifact['url'], digest).read_bytes()
+        files[f'libraries/{filename}'] = data
+        with ZipFile(BytesIO(data)) as jar:
+            for notice in ('LICENSE', 'NOTICE'):
+                files[f'Log4j-licenses/{filename}-{notice}.txt'] = jar.read(f'META-INF/{notice}')
+        library['MMC-hint'] = 'local'
+    with ZipFile(OFFLINE_LOG4J_FIX, 'w') as fix:
+        for path, data in files.items():
+            write(fix, path, data)
+        write(fix, MINECRAFT_PATCH, json.dumps(patch, indent=2).encode('utf-8'))
+    print(OFFLINE_LOG4J_FIX)
+
+
 def build_recovery():
     template = BytesIO()
     with ZipFile(DEST) as original, ZipFile(template, 'w') as profile:
         index = original.read('modrinth.index.json')
         components = []
         for uid, version, digest in COMPONENTS:
-            data = fetch(f'pinecone-{uid}-{version}.json', f'{META}/{uid}/{version}.json', digest).read_bytes()
-            patch = json.loads(data)
-            if (patch['uid'], patch['version']) != (uid, version):
-                raise ValueError(f'Incorrect component: {uid}')
+            data = load_component(uid, version, digest)
             if uid == 'net.minecraft':
-                for library in patch['libraries']:
-                    if library['name'] in LOG4J_LIBRARIES:
-                        artifact = library['downloads']['artifact']
-                        artifact['url'] = artifact['url'].replace(
-                            'https://elyprismlauncher.github.io/files/maven/',
-                            'https://files.prismlauncher.org/maven/',
-                        )
-                data = json.dumps(patch, indent=2).encode('utf-8')
                 with ZipFile(LOG4J_FIX, 'w') as fix:
                     write(fix, MINECRAFT_PATCH, data)
             components.append({'uid': uid, 'version': version, 'important': uid == 'net.minecraft'})
@@ -69,4 +101,9 @@ def build_recovery():
 
 
 if __name__ == '__main__':
-    build_recovery()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--offline-log4j', action='store_true', help='Package the two local Log4j libraries for an existing instance')
+    if parser.parse_args().offline_log4j:
+        build_offline_log4j_fix()
+    else:
+        build_recovery()
