@@ -6,7 +6,8 @@
     "size": 95415,
     "date": "2015-01-17",
     "requires": [],
-    "sha256": "05ae8f11b8f9012ebebbf179227b010829739c6284e30da5dd3db220ee682f8a"
+    "sha256": "05ae8f11b8f9012ebebbf179227b010829739c6284e30da5dd3db220ee682f8a",
+    "clientOnly": false
   },
   "thaumcraft": {
     "project": 223628,
@@ -17,7 +18,8 @@
     "requires": [
       "baubles"
     ],
-    "sha256": "3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be"
+    "sha256": "3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be",
+    "clientOnly": false
   },
   "automagy": {
     "project": 222153,
@@ -28,7 +30,8 @@
     "requires": [
       "thaumcraft"
     ],
-    "sha256": "4c1d78e0adee1754675d93ffbadc8c9fe205710cb77538b953e57810f9528efc"
+    "sha256": "4c1d78e0adee1754675d93ffbadc8c9fe205710cb77538b953e57810f9528efc",
+    "clientOnly": false
   },
   "thaumic-tinkerer": {
     "project": 75598,
@@ -39,7 +42,8 @@
     "requires": [
       "thaumcraft"
     ],
-    "sha256": "7aeb6d77a24c96a05324ba22c34b5a682d468daf8adf3c8540136b417f4727f1"
+    "sha256": "7aeb6d77a24c96a05324ba22c34b5a682d468daf8adf3c8540136b417f4727f1",
+    "clientOnly": false
   },
   "thaumic-exploration": {
     "project": 230969,
@@ -50,7 +54,8 @@
     "requires": [
       "thaumcraft"
     ],
-    "sha256": "ac85715fdf40a162d4b360b962a14d64a373535d002c04e4b24dfa51aeaa4b01"
+    "sha256": "ac85715fdf40a162d4b360b962a14d64a373535d002c04e4b24dfa51aeaa4b01",
+    "clientOnly": false
   },
   "industrial-craft": {
     "project": 242638,
@@ -59,7 +64,8 @@
     "size": 5633941,
     "date": "2016-12-09",
     "requires": [],
-    "sha256": "2c7a4d5ea98f286c84b591c0f4efad564b1dd74a7779d043475794884a3d1ca8"
+    "sha256": "2c7a4d5ea98f286c84b591c0f4efad564b1dd74a7779d043475794884a3d1ca8",
+    "clientOnly": false
   },
   "applied-energistics-2": {
     "project": 223794,
@@ -68,7 +74,8 @@
     "size": 2924325,
     "date": "2016-04-27",
     "requires": [],
-    "sha256": "0ec8cd1ede7f7bbbf73030eba8b06ebcc0583045ff4cc9aec080b1736581da71"
+    "sha256": "0ec8cd1ede7f7bbbf73030eba8b06ebcc0583045ff4cc9aec080b1736581da71",
+    "clientOnly": false
   },
   "buildcraft": {
     "project": 61811,
@@ -77,7 +84,8 @@
     "size": 2698098,
     "date": "2016-10-08",
     "requires": [],
-    "sha256": "9795ce722b8ade04d59bdc3ff02e779a601e90528ad271938a5ed0aecd1bb45e"
+    "sha256": "9795ce722b8ade04d59bdc3ff02e779a601e90528ad271938a5ed0aecd1bb45e",
+    "clientOnly": false
   },
   "forestry": {
     "project": 59751,
@@ -86,7 +94,8 @@
     "size": 3322286,
     "date": "2016-10-02",
     "requires": [],
-    "sha256": "bdebf1569584106c11e8ab137ddaf2ab10c2b3c1c8f1be0020b5c7dbb2ca2135"
+    "sha256": "bdebf1569584106c11e8ab137ddaf2ab10c2b3c1c8f1be0020b5c7dbb2ca2135",
+    "clientOnly": false
   },
   "railcraft": {
     "project": 51195,
@@ -95,7 +104,8 @@
     "size": 3724974,
     "date": "2016-05-13",
     "requires": [],
-    "sha256": "20d3c6ab0961545853207d263132788dde7198e9b9856a3abcd289c05691d1d5"
+    "sha256": "20d3c6ab0961545853207d263132788dde7198e9b9856a3abcd289c05691d1d5",
+    "clientOnly": false
   },
   "better-questing": {
     "project": 238856,
@@ -104,7 +114,8 @@
     "size": 1350443,
     "date": "2020-05-07",
     "requires": [],
-    "sha256": "1be0bdcdeb916d1a47d4cc89a4c3accddf58329b60b58baeddc06f41c156d363"
+    "sha256": "1be0bdcdeb916d1a47d4cc89a4c3accddf58329b60b58baeddc06f41c156d363",
+    "clientOnly": false
   },
   "better-questing-standard-expansion": {
     "project": 238857,
@@ -115,7 +126,8 @@
     "requires": [
       "better-questing"
     ],
-    "sha256": "ee25aa11d3fd1cda5e8a1366591fe4d3a917136b866b173e0505410c55b99ffb"
+    "sha256": "ee25aa11d3fd1cda5e8a1366591fe4d3a917136b866b173e0505410c55b99ffb",
+    "clientOnly": false
   },
   "roguelike-dungeons": {
     "project": 221585,
@@ -124,7 +136,8 @@
     "size": 593789,
     "date": "2016-04-19",
     "requires": [],
-    "sha256": "21dc2a1752540f8d09a6f332020c60c5a8e3b6170fed16e083b7340ec8ec367f"
+    "sha256": "21dc2a1752540f8d09a6f332020c60c5a8e3b6170fed16e083b7340ec8ec367f",
+    "clientOnly": false
   },
   "antique-atlas": {
     "project": 227795,
@@ -133,7 +146,8 @@
     "size": 1135508,
     "date": "2017-07-22",
     "requires": [],
-    "sha256": "b5f254eca8a77b11a0f62acde7a5f883baf750b626c785df835f03de2a2d4220"
+    "sha256": "b5f254eca8a77b11a0f62acde7a5f883baf750b626c785df835f03de2a2d4220",
+    "clientOnly": false
   },
   "iron-chests": {
     "project": 228756,
@@ -142,7 +156,8 @@
     "size": 158104,
     "date": "2015-03-22",
     "requires": [],
-    "sha256": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b"
+    "sha256": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b",
+    "clientOnly": false
   },
   "inventory-tweaks": {
     "project": 223094,
@@ -151,7 +166,8 @@
     "size": 224461,
     "date": "2014-08-06",
     "requires": [],
-    "sha256": "03aa8f9a012c2a34748648b8556c4391ca985bce744c4a589001c222f978ba04"
+    "sha256": "03aa8f9a012c2a34748648b8556c4391ca985bce744c4a589001c222f978ba04",
+    "clientOnly": true
   },
   "bibliocraft": {
     "project": 228027,
@@ -160,7 +176,8 @@
     "size": 5452316,
     "date": "2017-05-22",
     "requires": [],
-    "sha256": "6c6cdba3b5fc7ceedb4441063d41482b0ee0736dd7354931dc599ec1de1f33ef"
+    "sha256": "6c6cdba3b5fc7ceedb4441063d41482b0ee0736dd7354931dc599ec1de1f33ef",
+    "clientOnly": false
   },
   "codechickencore": {
     "project": 222213,
@@ -168,7 +185,8 @@
     "jar": "CodeChickenCore-1.7.10-1.0.7.48-universal.jar",
     "size": 143985,
     "requires": [],
-    "sha256": "98b33b39c05e83fe76d7bfedda76db686acccd53c0e996c11da75838b15a1399"
+    "sha256": "98b33b39c05e83fe76d7bfedda76db686acccd53c0e996c11da75838b15a1399",
+    "clientOnly": false
   },
   "notenoughitems": {
     "project": 222211,
@@ -178,6 +196,150 @@
     "requires": [
       "codechickencore"
     ],
-    "sha256": "3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c"
+    "sha256": "3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c",
+    "clientOnly": false
+  },
+  "carpenters-blocks": {
+    "project": 228932,
+    "file": 2333195,
+    "jar": "Carpenter's Blocks v3.3.8.1 - MC 1.7.10.jar",
+    "size": 510164,
+    "date": "2016-09-30",
+    "requires": [],
+    "sha256": "ac3d42a5fa4af8abab3482678e93c6f4a36a371e12baa9c4aad4e983b0257698",
+    "clientOnly": false
+  },
+  "mrcrayfish-furniture-mod": {
+    "project": 55438,
+    "file": 2221679,
+    "jar": "MrCrayfishFurnitureModv3.4.7(1.7.10).jar",
+    "size": 1728686,
+    "date": "2014-12-12",
+    "requires": [],
+    "sha256": "6cc11b93914c7ec84036cd5922cf1cbad9a6da663fdfe82a809b2ec737707729",
+    "clientOnly": false
+  },
+  "witching-gadgets": {
+    "project": 228268,
+    "file": 2262119,
+    "jar": "WitchingGadgets-1.7.10-1.1.10.jar",
+    "size": 4217711,
+    "date": "2015-10-12",
+    "requires": [
+      "travellers-gear",
+      "thaumcraft"
+    ],
+    "sha256": "182cbb67db9de205ebaea9e2c986eca372060ac7acdce593aa5fb14a1af90a44",
+    "clientOnly": false
+  },
+  "travellers-gear": {
+    "project": 224440,
+    "file": 2262112,
+    "jar": "TravellersGear-1.7.10-1.16.6.jar",
+    "size": 312717,
+    "date": "2015-10-12",
+    "requires": [],
+    "sha256": "f4bc72fb618cfcb682c4d8b63cd379daf8f3e75d784778a6b7a511ab786923df",
+    "clientOnly": false
+  },
+  "electro-magic-tools": {
+    "project": 236669,
+    "file": 2336582,
+    "jar": "ElectroMagicTools-1.2.6.2[1.7.10].jar",
+    "size": 1681384,
+    "date": "2016-10-14",
+    "requires": [
+      "thaumcraft",
+      "industrial-craft"
+    ],
+    "sha256": "721a985bd4aaf9c8e5f26bcb0a0b3416f4ac900e0138840335f78208c07ce59f",
+    "clientOnly": false
+  },
+  "gadomancy": {
+    "project": 237271,
+    "file": 2338768,
+    "jar": "gadomancy-1.7.10-1.0.7.3.jar",
+    "size": 7239945,
+    "date": "2016-10-23",
+    "requires": [
+      "thaumcraft"
+    ],
+    "sha256": "28aea728f1ac7c4f0165c3cdf11d367c140764841181c867c15bd35bc823bcc5",
+    "clientOnly": false
+  },
+  "thaumic-bases": {
+    "project": 232192,
+    "file": 2250677,
+    "jar": "ThaumicBases-1.3.1710.4.jar",
+    "size": 1827409,
+    "date": "2015-08-04",
+    "requires": [
+      "thaumcraft",
+      "dummycore"
+    ],
+    "sha256": "4a1463028fe07e4997ab45c54867832c1ddb200df34ae88bb1056e165b48193d",
+    "clientOnly": false
+  },
+  "biomes-o-plenty": {
+    "project": 220318,
+    "file": 2308122,
+    "jar": "BiomesOPlenty-1.7.10-2.1.0.2027-universal.jar",
+    "size": 5755129,
+    "date": "2016-06-17",
+    "requires": [],
+    "sha256": "33a6fda0043d7f19bb72902b22001a0fcd950f39279683945b8c1135717f55fa",
+    "clientOnly": false
+  },
+  "damage-indicators-mod": {
+    "project": 59489,
+    "file": 2692129,
+    "jar": "[1.7.10]DamageIndicatorsMod-3.3.2.jar",
+    "size": 283244,
+    "date": "2019-03-26",
+    "requires": [],
+    "sha256": "86c858dc943aca63a54157b758433f65353c959a54c48933c49d6c8cc02d3f84",
+    "clientOnly": true
+  },
+  "dummycore": {
+    "project": 230103,
+    "file": 2244260,
+    "jar": "DummyCore1.13.jar",
+    "size": 106884,
+    "date": "2015-06-25",
+    "requires": [],
+    "sha256": "0264a91857ef350ec29c6dcca8c7fab87cf20819984ed8efc99e495402350875",
+    "clientOnly": false
+  },
+  "mystcraft": {
+    "project": 224599,
+    "file": 2321554,
+    "jar": "mystcraft-1.7.10-0.12.3.03.jar",
+    "size": 2209927,
+    "date": "2016-08-08",
+    "requires": [],
+    "sha256": "e7c5bd5d9b1da3be2bb21bc41ab24647c962d9f225aa7aacb7d0296241d27462",
+    "clientOnly": false
+  },
+  "thaumic-horizons": {
+    "project": 227914,
+    "file": 2265882,
+    "jar": "thaumichorizons-1.7.10-1.1.9.jar",
+    "date": "2015-11-09",
+    "requires": [
+      "thaumcraft"
+    ],
+    "size": 2456405,
+    "sha256": "2abfff2f5f103f1d5203d5e73445e2885d5d32170e8f0af259f5cf92b92273df",
+    "clientOnly": false
+  },
+  "dynamic-lights": {
+    "project": 227874,
+    "file": 2337326,
+    "jar": "Dynamic Lights-1.3.9a-MC1.7.10.jar",
+    "date": "2016-10-16",
+    "requires": [],
+    "size": 48937,
+    "sha256": "c70d65a62800d1ef334715e9208b4b1fa1b24dcc9408c66d4ce207ed8fbf68de",
+    "clientOnly": true
   }
 }
