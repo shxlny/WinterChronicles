@@ -72,3 +72,33 @@ class Pack(unittest.TestCase):
                 self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
                 self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())
                 self.assertEqual(mod.read('winterchronicles/WinterChronicles.class')[6:8], b'\x004')
+
+    def test_mod_coverage(self):
+        import json
+        import quests
+        coverage = json.loads((quests.ROOT / 'pack/coverage.json').read_text('utf8'))
+        self.assertEqual(set(coverage), set(MODS) | {'winterchronicles'})
+        ids = {q['questID:3'] for q in quests.generate()['questDatabase:9'].values()}
+        for name, examples in coverage.items():
+            if name in {'dummycore', 'codechickencore'}:
+                self.assertEqual(examples, 'library')
+            else:
+                self.assertIsInstance(examples, list)
+                self.assertTrue(examples and set(examples) <= ids, name)
+
+    def test_research(self):
+        import quests
+        from io import BytesIO
+        from zipfile import ZipFile
+        build()
+        with ZipFile(OUT) as pack:
+            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.3.0.jar'))) as mod:
+                rows = mod.read('wc-research.properties').decode('ascii').splitlines()
+        keys = dict(row.split('=') for row in rows)
+        self.assertEqual(keys['wcR305'], 'NITOR')
+        self.assertEqual(len(set(keys.values())), 16)
+        scores = {q['tasks:9']['0:10']['scoreName:8']
+                  for q in quests.generate()['questDatabase:9'].values()
+                  if 'scoreName:8' in q['tasks:9']['0:10']}
+        self.assertEqual(scores, set(keys))
+        self.assertTrue(all(len(key) <= 16 for key in scores))

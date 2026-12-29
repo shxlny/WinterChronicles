@@ -2,7 +2,11 @@ package winterchronicles;
 
 import cpw.mods.fml.common.Mod;
 import net.minecraft.scoreboard.Scoreboard;
-import net.minecraft.scoreboard.IScoreObjectiveCriteria;
+import betterquesting.api.questing.IQuest;
+import betterquesting.api2.storage.DBEntry;
+import betterquesting.api2.utils.ParticipantInfo;
+import betterquesting.questing.QuestDatabase;
+import bq_standard.tasks.TaskScoreboard;
 import net.minecraft.scoreboard.ScoreObjective;
 import thaumcraft.api.research.ResearchCategories;
 import thaumcraft.common.lib.research.ResearchManager;
@@ -36,8 +40,13 @@ public class WinterProbe {
             String key = ResearchProgress.KEYS.getProperty(id);
             if (ResearchCategories.getResearch(key) == null) throw new AssertionError(key);
         }
+        IQuest quest = QuestDatabase.INSTANCE.getValue(305);
+        DBEntry<IQuest> entry = new DBEntry<>(305, quest);
+        TaskScoreboard task = (TaskScoreboard) quest.getTasks().getValue(0);
+        ParticipantInfo participant = new ParticipantInfo(p);
+        task.detect(participant, entry);
+        if (task.isComplete(participant.UUID)) throw new AssertionError("premature completion");
         ScoreObjective objective = board.func_96518_b("wcR305");
-        if (objective == null) objective = board.func_96535_a("wcR305", IScoreObjectiveCriteria.field_96641_b);
         ResearchProgress.sync(p);
         if (board.func_96529_a(p.func_70005_c_(), objective).func_96652_c() != 0)
             throw new AssertionError("unexpected NITOR");
@@ -45,6 +54,8 @@ public class WinterProbe {
         ResearchProgress.sync(p);
         if (board.func_96529_a(p.func_70005_c_(), objective).func_96652_c() != 1)
             throw new AssertionError("NITOR missing");
+        task.detect(participant, entry);
+        if (!task.isComplete(participant.UUID)) throw new AssertionError("BQ did not detect NITOR");
         System.out.println("WINTER_PROBE_OK");
     }
 }

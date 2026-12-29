@@ -1,4 +1,4 @@
-# Моды 0.2.0-alpha
+# Моды 0.3.0-alpha
 
 [Forge 10.13.4.1614](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.7.10.html), Java 8 x64. В таблице приведены явные связи пакета. Конкретные файлы и контрольные суммы хранятся в pack/mods.json.
 
@@ -37,7 +37,7 @@
 [`TravellersGear-1.7.10-1.16.6.jar`](https://www.curseforge.com/minecraft/mc-mods/travellers-gear/files/2262112) | Обе | —
 [`WitchingGadgets-1.7.10-1.1.10.jar`](https://www.curseforge.com/minecraft/mc-mods/witching-gadgets/files/2262119) | Обе | travellers-gear, thaumcraft
 
-[CodeChickenLib 1.1.3.141](https://chickenbones.net/maven/codechicken/CodeChickenLib/1.7.10-1.1.3.141/CodeChickenLib-1.7.10-1.1.3.141-universal.jar) ставится через tools/prepare.py по HTTPS в mods/1.7.10. WinterChronicles 0.2.0 собирается из mod/src и включается в overrides/mods. На сервере нужны оба файла.
+[CodeChickenLib 1.1.3.141](https://chickenbones.net/maven/codechicken/CodeChickenLib/1.7.10-1.1.3.141/CodeChickenLib-1.7.10-1.1.3.141-universal.jar) ставится через tools/prepare.py по HTTPS в mods/1.7.10. WinterChronicles 0.3.0 собирается из mod/src и включается в overrides/mods. На сервере нужны оба файла.
 
 Основу составляют версии 2014–2016 годов. BiblioCraft, Antique Atlas, Damage Indicators, CodeChickenCore и связка Better Questing опубликованы позднее для 1.7.10.
 
