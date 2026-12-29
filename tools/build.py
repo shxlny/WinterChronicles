@@ -37,7 +37,7 @@ def build():
         archive.writestr(ZipInfo('manifest.json'), json.dumps(data, indent=2))
         for file in sorted((ROOT / 'pack/overrides').rglob('*')):
             if file.is_file():
-                if file.suffix.lower() not in {'.txt', '.json', '.cfg', '.lang'}:
+                if file.suffix.lower() not in {'.txt', '.json', '.cfg', '.lang', '.mcmeta'}:
                     raise ValueError(file)
                 archive.writestr(ZipInfo(file.relative_to(ROOT / 'pack').as_posix()), file.read_bytes())
     with ZipFile(OUT) as archive:

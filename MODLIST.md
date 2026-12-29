@@ -20,7 +20,6 @@
 [`ironchest-1.7.10-6.0.62.742-universal.jar`](https://www.curseforge.com/minecraft/mc-mods/iron-chests/files/2230908) | 2015-03-22 | —
 [`InventoryTweaks-1.59-dev-152.jar`](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks/files/2210792) | 2014-08-06 | —
 [`BiblioCraft[v1.11.7][MC1.7.10].jar`](https://www.curseforge.com/minecraft/mc-mods/bibliocraft/files/2423369) | 2017-05-22 | —
-
 [CodeChickenCore 1.0.7.48](https://www.curseforge.com/minecraft/mc-mods/codechickencore/files/3293859) | — | CodeChickenLib 1.1.3.141
 [NEI 1.0.5.120](https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2302312) | — | CodeChickenCore
 
