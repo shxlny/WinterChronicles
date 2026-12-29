@@ -31,7 +31,7 @@ Minecraft 1.7.10 и Forge 10.13.4.1614 указаны в архиве. Оба з
 
 ### Тайм-аут на `log4j-api` и `log4j-core` с ElyPrism
 
-Нажми Abort и открой папку экземпляра WinterChronicles из лаунчера. Найди каталог с `mmc-pack.json` и папкой `patches`. Если открылась `.minecraft`, поднимись на один уровень. Закрой Pinecone MC, скопируй из ZIP в каталог экземпляра папки `libraries` и `patches` и подтверди замену `patches/net.minecraft.json`. Запусти тот же экземпляр. Pinecone загрузит оба JAR Log4j с диска. [Автономное исправление](https://github.com/shxlny/WinterChronicles/releases/download/pinecone-log4j-offline-0.5.1/WinterChronicles-0.5.1-alpha-PineconeMC-Log4j-Offline.zip)
+Нажми Abort и открой папку экземпляра WinterChronicles из лаунчера. Найди каталог с `mmc-pack.json` и папкой `patches`. Если открылась `.minecraft`, поднимись на один уровень. Закрой Pinecone MC, скопируй из `WinterChronicles-0.5.1-alpha-PineconeMC-Log4j-Offline.zip` в каталог экземпляра папки `libraries` и `patches` и подтверди замену `patches/net.minecraft.json`. Запусти тот же экземпляр. Pinecone загрузит оба JAR Log4j с диска.
 
 Для повторной сборки исправления запусти `py -3 tools/pinecone_recovery.py --offline-log4j`. Скрипт загружает две версии `2.0-beta9-fixed` с Prism Launcher, сверяет SHA-256 и добавляет лицензии и уведомления из исходных JAR.
 
