@@ -1,23 +1,25 @@
 """Compile against SRG names using public Forge mappings and local build cache."""
 import hashlib
+import json
 import lzma
 import os
 from pathlib import Path
 import shutil
 import subprocess
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / 'run'
-TARGET = ROOT / 'dist/WinterChronicles-0.4.0.jar'
+TARGET = ROOT / 'dist/WinterChronicles-0.5.0.jar'
 FORGE = '1.7.10-10.13.4.1614-1.7.10'
 
 
 def fetch(name, url, sha):
     path = CACHE / name
     if not path.exists():
-        with urlopen(Request(url, headers={"User-Agent": "WinterChronicles-Build/0.4.0"}), timeout=90) as response:
+        with urlopen(Request(url, headers={"User-Agent": "WinterChronicles-Build/0.5.0"}), timeout=90) as response:
             data = response.read()
         if hashlib.sha256(data).hexdigest() != sha:
             raise ValueError(url)
@@ -38,17 +40,30 @@ def compile_mod():
                   '00d1ca02192c7efb87da95552ebf247021f1e1d642f86d0a03076314def11529')
     server = fetch('minecraft_server.1.7.10.jar', 'https://launcher.mojang.com/v1/objects/952438ac4e01b4d115c5fc38f891710c4941df29/server.jar',
                    'c70870f00c4024d829e154f7e5f4e885b02dd87991726a3308d81f513972f3fc')
+    client = fetch('minecraft_client.1.7.10.jar', 'https://launcher.mojang.com/v1/objects/e80d9b3bf5085002218d4be59e668bac718abbc6/client.jar',
+                   'a4fc2284657544e0f4bcc964f927c2fda3e3a205178ed1d5d58883aaf9780cce')
     ss = fetch('ss.jar', 'https://repo.maven.apache.org/maven2/net/md-5/SpecialSource/1.11.4/SpecialSource-1.11.4-shaded.jar',
                'e2cab24b1c12400ad73b15972bb21e4273a0dc7081c8b3c136ddfdd824c78518')
     mappings = CACHE / 'm.srg'
     with ZipFile(forge) as jar:
         mappings.write_bytes(lzma.decompress(jar.read('deobfuscation_data-1.7.10.lzma')))
     cp = []
-    for source in (forge, server):
+    for source in (forge, client, server):
         output = CACHE / ('srg-' + source.name)
         if not output.exists():
             subprocess.run([java, '-jar', ss, '-i', source, '-o', output, '-m', mappings], check=True)
         cp.append(str(output))
+    mods = json.loads((ROOT / 'pack/mods.json').read_text('utf8'))
+    for dependency in ('industrial-craft', 'thaumcraft'):
+        artifact = mods[dependency]
+        file = artifact['file']
+        name = artifact['jar']
+        url = f'https://edge.forgecdn.net/files/{file // 1000}/{file % 1000}/{quote(name)}'
+        installed = CACHE / 'mods' / name
+        if installed.exists() and hashlib.sha256(installed.read_bytes()).hexdigest() == artifact['sha256']:
+            cp.append(str(installed))
+        else:
+            cp.append(str(fetch(name, url, artifact['sha256'])))
     from tempfile import TemporaryDirectory
     with TemporaryDirectory() as temp:
         classes = Path(temp)

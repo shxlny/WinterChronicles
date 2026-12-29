@@ -72,7 +72,7 @@ def generate():
                        'preRequisites:11': req, 'tasks:9': entries([task]), 'rewards:9': entries([reward])})
     return {'build:8': '3.0.328', 'format:8': '2.0.0', 'questDatabase:9': entries(quests),
             'questLines:9': entries(lines), 'questSettings:10': {'betterquesting:10': {
-                'pack_name:8': 'WinterChronicles', 'pack_version:3': 3, 'party_enable:1': 1,
+                'pack_name:8': 'WinterChronicles', 'pack_version:3': 4, 'party_enable:1': 1,
                 'editMode:1': 0, 'hardcore:1': 0}}}
 
 

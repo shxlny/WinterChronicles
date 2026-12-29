@@ -2,6 +2,9 @@ package winterchronicles;
 
 import cpw.mods.fml.common.FMLCommonHandler;
 import cpw.mods.fml.common.Mod;
+import cpw.mods.fml.common.SidedProxy;
+import cpw.mods.fml.common.event.FMLPostInitializationEvent;
+import cpw.mods.fml.common.network.NetworkRegistry;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import cpw.mods.fml.common.gameevent.PlayerEvent;
@@ -13,21 +16,37 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.ChatComponentText;
+import net.minecraft.util.ChatComponentTranslation;
 import net.minecraft.world.World;
 import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.util.Random;
 
-@Mod(modid="winterchronicles", name="WinterChronicles", version="0.4.0", acceptedMinecraftVersions="[1.7.10]")
+@Mod(modid="winterchronicles", name="WinterChronicles", version="0.5.0", acceptedMinecraftVersions="[1.7.10]",
+        dependencies="required-after:IC2;required-after:Thaumcraft")
 public final class WinterChronicles {
     private static final Gift GIFT = new Gift();
+    private final AdventCalendar calendar = new AdventCalendar(this);
+
+    @SidedProxy(clientSide = "winterchronicles.CalendarClientGui", serverSide = "winterchronicles.AdventCalendar$ServerGui")
+    public static AdventCalendar.ServerGui calendarGui;
 
     @Mod.EventHandler
     public void init(FMLPreInitializationEvent event) {
         GameRegistry.registerItem(GIFT, "gift");
+        GameRegistry.registerItem(calendar, "advent_calendar");
+        FestiveBlocks.register();
+        NetworkRegistry.INSTANCE.registerGuiHandler(this, calendarGui);
         GameRegistry.registerWorldGenerator(new SnowCover(), Integer.MAX_VALUE);
         ResearchProgress.initialize();
         FMLCommonHandler.instance().bus().register(this);
+    }
+
+    @Mod.EventHandler
+    public void recipes(FMLPostInitializationEvent event) {
+        FestiveBlocks.recipes();
+        calendar.registerRecipe();
+        FestiveResearch.register();
     }
 
     private static void give(EntityPlayer player, ItemStack stack) {
@@ -64,13 +83,7 @@ public final class WinterChronicles {
     public void login(PlayerEvent.PlayerLoggedInEvent event) {
         if (!(event.player instanceof EntityPlayerMP)) return;
         EntityPlayerMP player = (EntityPlayerMP) event.player;
-        // Forge adds getEntityData to Entity at runtime.
-        NBTTagCompound data;
-        try {
-            data = (NBTTagCompound) player.getClass().getMethod("getEntityData").invoke(player);
-        } catch (ReflectiveOperationException ex) {
-            throw new IllegalStateException(ex);
-        }
+        NBTTagCompound data = AdventCalendar.playerData(player);
         NBTTagCompound saved = data.func_74775_l("PlayerPersisted");
         int today = (int) LocalDate.now(ZoneOffset.UTC).toEpochDay();
         int day = CalendarRule.next(saved.func_74762_e("wcDay"), saved.func_74762_e("wcDate"), today);
@@ -78,8 +91,10 @@ public final class WinterChronicles {
         saved.func_74768_a("wcDay", day);
         saved.func_74768_a("wcDate", today);
         data.func_74782_a("PlayerPersisted", saved);
-        give(player, new ItemStack(GIFT, day == 31 ? 5 : day % 7 == 0 ? 2 : 1));
-        if (player.field_71135_a != null) player.func_145747_a(new ChatComponentText("§bЗимний календарь §f• День " + day + " из 31. Открой подарок правой кнопкой!"));
+        give(player, new ItemStack(GIFT, CalendarRule.giftCount(day)));
+        if (player.field_71135_a != null) {
+            player.func_145747_a(new ChatComponentTranslation("wc.calendar.login", day, CalendarRule.LAST_DAY));
+        }
     }
 
     @SubscribeEvent

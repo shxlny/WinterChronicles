@@ -9383,6 +9383,382 @@
           }
         }
       }
+    },
+    "200:10": {
+      "questID:3": 441,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Под ёлку",
+          "desc:8": "Собери декоративные подарки из красной шерсти, бумаги и сундука. Поставь их под ёлкой после проверки задания.",
+          "icon:10": {
+            "id:8": "winterchronicles:decorative_parcel",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:decorative_parcel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "201:10": {
+      "questID:3": 442,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Еловый стол",
+          "desc:8": "Сплети венок из еловой листвы и красной шерсти. Положи венок у края праздничного стола.",
+          "icon:10": {
+            "id:8": "winterchronicles:fir_wreath",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        441
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:fir_wreath",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "202:10": {
+      "questID:3": 443,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тридцать одно окошко",
+          "desc:8": "Собери календарь из бумаги, красной шерсти и золотого самородка. Открой его правой кнопкой мыши и наведи курсор на день с бонусом.",
+          "icon:10": {
+            "id:8": "winterchronicles:advent_calendar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:advent_calendar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "203:10": {
+      "questID:3": 444,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Огоньки от генератора",
+          "desc:8": "Собери гирлянду из стекла, красной пыли и изолированного медного провода. Подключи напрямую к генератору IC2 или через кабель низкого напряжения.",
+          "icon:10": {
+            "id:8": "winterchronicles:electric_garland",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:electric_garland",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "204:10": {
+      "questID:3": 445,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Морозная звезда",
+          "desc:8": "После нитора открой во вкладке «Зимние огни» исследование морозной звезды. Для зачёта достаточно изучения.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumonomicon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "taskID:8": "bq_standard:scoreboard",
+          "scoreName:8": "wcR445",
+          "scoreDisp:8": "Морозная звезда",
+          "type:8": "dummy",
+          "operation:8": "EQUAL",
+          "target:3": 1,
+          "unitConversion:5": 1.0,
+          "unitSuffix:8": ""
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "205:10": {
+      "questID:3": 446,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Сияние на ветке",
+          "desc:8": "Собери морозные звёзды в магическом верстаке из снежка и светопыли. Используй жезл с запасом вис Воздуха и Порядка.",
+          "icon:10": {
+            "id:8": "winterchronicles:frost_star",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        445
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:frost_star",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "206:10": {
+      "questID:3": 447,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Фонарь северного сияния",
+          "desc:8": "Изучи наполнение и открой рецепт фонаря во вкладке «Зимние огни».",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumonomicon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        445
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "taskID:8": "bq_standard:scoreboard",
+          "scoreName:8": "wcR447",
+          "scoreDisp:8": "Фонарь северного сияния",
+          "type:8": "dummy",
+          "operation:8": "EQUAL",
+          "target:3": 1,
+          "unitConversion:5": 1.0,
+          "unitSuffix:8": ""
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "207:10": {
+      "questID:3": 448,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Свет над двором",
+          "desc:8": "Возьми морозную звезду для центрального пьедестала. Подготовь стекло, золото и банки эссенции света и холода для наполнения.",
+          "icon:10": {
+            "id:8": "winterchronicles:aurora_lantern",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        447
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "winterchronicles:aurora_lantern",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
     }
   },
   "questLines:9": {
@@ -11073,12 +11449,86 @@
           "sizeY:3": 24
         }
       }
+    },
+    "16:10": {
+      "lineID:3": 16,
+      "order:3": 16,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Огни зимнего дома",
+          "desc:8": "Праздничные украшения, тёплый свет и календарь WinterChronicles.",
+          "icon:10": {
+            "id:8": "winterchronicles:advent_calendar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 441,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 442,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 443,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 444,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 445,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 446,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 447,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 448,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
     }
   },
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "WinterChronicles",
-      "pack_version:3": 3,
+      "pack_version:3": 4,
       "party_enable:1": 1,
       "editMode:1": 0,
       "hardcore:1": 0

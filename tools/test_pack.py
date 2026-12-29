@@ -67,11 +67,14 @@ class Pack(unittest.TestCase):
         build()
         with ZipFile(OUT) as pack:
             jars = [name for name in pack.namelist() if name.endswith('.jar')]
-            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.4.0.jar'])
+            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.5.0.jar'])
             with ZipFile(BytesIO(pack.read(jars[0]))) as mod:
                 self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
                 self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())
                 self.assertNotIn('winterchronicles/SnowCoverProbe.class', mod.namelist())
+                self.assertNotIn('winterchronicles/FestiveContentProbe.class', mod.namelist())
+                self.assertIn('winterchronicles/CalendarScreen.class', mod.namelist())
+                self.assertIn('assets/winterchronicles/textures/blocks/electric_garland_on.png', mod.namelist())
                 self.assertEqual(mod.read('winterchronicles/WinterChronicles.class')[6:8], b'\x004')
 
     def test_mod_coverage(self):
@@ -93,11 +96,11 @@ class Pack(unittest.TestCase):
         from zipfile import ZipFile
         build()
         with ZipFile(OUT) as pack:
-            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.4.0.jar'))) as mod:
+            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.5.0.jar'))) as mod:
                 rows = mod.read('wc-research.properties').decode('ascii').splitlines()
         keys = dict(row.split('=') for row in rows)
         self.assertEqual(keys['wcR305'], 'NITOR')
-        self.assertEqual(len(set(keys.values())), 16)
+        self.assertEqual(len(set(keys.values())), 18)
         scores = {q['tasks:9']['0:10']['scoreName:8']
                   for q in quests.generate()['questDatabase:9'].values()
                   if 'scoreName:8' in q['tasks:9']['0:10']}
