@@ -1,0 +1,99 @@
+package winterchronicles;
+
+import cpw.mods.fml.common.FMLCommonHandler;
+import cpw.mods.fml.common.Mod;
+import cpw.mods.fml.common.event.FMLPreInitializationEvent;
+import cpw.mods.fml.common.eventhandler.SubscribeEvent;
+import cpw.mods.fml.common.gameevent.PlayerEvent;
+import cpw.mods.fml.common.gameevent.TickEvent;
+import cpw.mods.fml.common.registry.GameRegistry;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.util.ChatComponentText;
+import net.minecraft.world.World;
+import java.time.LocalDate;
+import java.time.ZoneOffset;
+import java.util.Random;
+
+@Mod(modid="winterchronicles", name="WinterChronicles", version="0.2.0", acceptedMinecraftVersions="[1.7.10]")
+public final class WinterChronicles {
+    private static final Gift GIFT = new Gift();
+
+    @Mod.EventHandler
+    public void init(FMLPreInitializationEvent event) {
+        GameRegistry.registerItem(GIFT, "gift");
+        FMLCommonHandler.instance().bus().register(this);
+    }
+
+    private static void give(EntityPlayer player, ItemStack stack) {
+        if (!player.field_71071_by.func_70441_a(stack)) {
+            player.func_71019_a(stack, false);
+        }
+    }
+
+    public static final class Gift extends Item {
+        public Gift() {
+            func_77655_b("winterchronicles.gift");
+            func_111206_d("winterchronicles:gift");
+            func_77625_d(16);
+        }
+
+        @Override
+        public ItemStack func_77659_a(ItemStack stack, World world, EntityPlayer player) {
+            if (world.field_72995_K || stack.field_77994_a < 1) return stack;
+            Random random = world.field_73012_v;
+            int roll = random.nextInt(100);
+            String loot = roll < 40 ? "cookie" : roll < 65 ? "snowball" :
+                          roll < 85 ? "glowstone_dust" : roll < 97 ? "iron_ingot" : "emerald";
+            int count = roll < 65 ? 4 : roll < 85 ? 2 : 1;
+            Item reward = GameRegistry.findItem("minecraft", loot);
+            if (reward == null) return stack;
+            give(player, new ItemStack(reward, count));
+            stack.field_77994_a--;
+            world.func_72956_a(player, "random.levelup", 0.5F, 1.4F);
+            return stack;
+        }
+    }
+
+    @SubscribeEvent
+    public void login(PlayerEvent.PlayerLoggedInEvent event) {
+        if (!(event.player instanceof EntityPlayerMP)) return;
+        EntityPlayerMP player = (EntityPlayerMP) event.player;
+        // Forge adds getEntityData to Entity at runtime.
+        NBTTagCompound data;
+        try {
+            data = (NBTTagCompound) player.getClass().getMethod("getEntityData").invoke(player);
+        } catch (ReflectiveOperationException ex) {
+            throw new IllegalStateException(ex);
+        }
+        NBTTagCompound saved = data.func_74775_l("PlayerPersisted");
+        int today = (int) LocalDate.now(ZoneOffset.UTC).toEpochDay();
+        int day = CalendarRule.next(saved.func_74762_e("wcDay"), saved.func_74762_e("wcDate"), today);
+        if (day == 0) return;
+        saved.func_74768_a("wcDay", day);
+        saved.func_74768_a("wcDate", today);
+        data.func_74782_a("PlayerPersisted", saved);
+        give(player, new ItemStack(GIFT, day == 31 ? 5 : day % 7 == 0 ? 2 : 1));
+        player.func_145747_a(new ChatComponentText("§bЗимний календарь §f• День " + day + " из 31. Открой подарок правой кнопкой!"));
+    }
+
+    @SubscribeEvent
+    public void winter(TickEvent.PlayerTickEvent event) {
+        if (event.phase != TickEvent.Phase.END || !(event.player instanceof EntityPlayerMP)) return;
+        EntityPlayerMP player = (EntityPlayerMP) event.player;
+        World world = player.field_70170_p;
+        if (player.field_70173_aa % 12000 != 0 || !player.func_70089_S() ||
+            world.field_73012_v.nextInt(3) != 0) return;
+        if (world.field_73012_v.nextBoolean()) {
+            player.func_145747_a(new ChatComponentText("§bСнежный переполох! Лови снежки."));
+            give(player, new ItemStack(GameRegistry.findItem("minecraft", "snowball"), 8));
+        } else {
+            player.func_145747_a(new ChatComponentText("§6Запах корицы… Время пить чай!"));
+            give(player, new ItemStack(GameRegistry.findItem("minecraft", "cookie"), 3));
+        }
+        world.func_72956_a(player, "random.orb", 0.4F, 1.2F);
+    }
+}

@@ -1,0 +1,65 @@
+"""Compile against SRG names using public Forge mappings and local build cache."""
+import hashlib
+import lzma
+import os
+from pathlib import Path
+import shutil
+import subprocess
+from urllib.request import urlopen
+from zipfile import ZipFile, ZipInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / 'run'
+TARGET = ROOT / 'dist/WinterChronicles-0.2.0.jar'
+FORGE = '1.7.10-10.13.4.1614-1.7.10'
+
+
+def fetch(name, url, sha):
+    path = CACHE / name
+    if not path.exists():
+        with urlopen(url, timeout=90) as response:
+            data = response.read()
+        if hashlib.sha256(data).hexdigest() != sha:
+            raise ValueError(url)
+        path.write_bytes(data)
+    if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+        raise ValueError(name)
+    return path
+
+
+def compile_mod():
+    CACHE.mkdir(exist_ok=True)
+    TARGET.parent.mkdir(exist_ok=True)
+    home = Path(os.environ.get('WC_JDK', CACHE / 'jdk'))
+    java, javac = [str(home / 'bin' / exe) for exe in ('java', 'javac')]
+    if b'1.8.' not in subprocess.check_output([javac, '-version'], stderr=subprocess.STDOUT):
+        raise RuntimeError('Set WC_JDK to JDK 8')
+    forge = fetch('forge.jar', f'https://maven.minecraftforge.net/net/minecraftforge/forge/{FORGE}/forge-{FORGE}-universal.jar',
+                  '00d1ca02192c7efb87da95552ebf247021f1e1d642f86d0a03076314def11529')
+    server = fetch('minecraft_server.1.7.10.jar', 'https://launcher.mojang.com/v1/objects/952438ac4e01b4d115c5fc38f891710c4941df29/server.jar',
+                   'c70870f00c4024d829e154f7e5f4e885b02dd87991726a3308d81f513972f3fc')
+    ss = fetch('ss.jar', 'https://repo.maven.apache.org/maven2/net/md-5/SpecialSource/1.11.4/SpecialSource-1.11.4-shaded.jar',
+               'e2cab24b1c12400ad73b15972bb21e4273a0dc7081c8b3c136ddfdd824c78518')
+    mappings = CACHE / 'm.srg'
+    with ZipFile(forge) as jar:
+        mappings.write_bytes(lzma.decompress(jar.read('deobfuscation_data-1.7.10.lzma')))
+    cp = []
+    for source in (forge, server):
+        output = CACHE / ('srg-' + source.name)
+        if not output.exists():
+            subprocess.run([java, '-jar', ss, '-i', source, '-o', output, '-m', mappings], check=True)
+        cp.append(str(output))
+    from tempfile import TemporaryDirectory
+    with TemporaryDirectory() as temp:
+        classes = Path(temp)
+        subprocess.run([javac, '-encoding', 'UTF-8', '-cp', os.pathsep.join(cp), '-d', classes,
+                        *sorted((ROOT / 'mod/src').glob('*.java'))], check=True)
+        shutil.copytree(ROOT / 'mod/resources', classes, dirs_exist_ok=True)
+        with ZipFile(TARGET, 'w') as archive:
+            for path in sorted(classes.rglob('*')):
+                if path.is_file():
+                    archive.writestr(ZipInfo(path.relative_to(classes).as_posix()), path.read_bytes())
+
+
+if __name__ == '__main__':
+    compile_mod()
