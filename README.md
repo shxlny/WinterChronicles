@@ -4,7 +4,7 @@
 
 ## Запуск в Pinecone MC
 
-1. Скачай `WinterChronicles-0.5.0-alpha-PineconeMC.mrpack` из [релиза на GitHub](https://github.com/shxlny/WinterChronicles/releases/tag/v0.5.0-alpha). Архив оставь в исходном виде.
+1. Скачай архив и оставь его в исходном виде. [WinterChronicles для Pinecone MC](https://github.com/shxlny/WinterChronicles/raw/refs/heads/main/releases/WinterChronicles-0.5.0-alpha-PineconeMC.mrpack)
 2. В Pinecone MC открой «Добавить сборку» → «Импорт», выбери скачанный файл и подтверди импорт. Лаунчер загрузит Forge, 32 мода и CodeChickenLib.
 3. Выбери WinterChronicles и нажми «Играть». Для первого запуска нужен настроенный аккаунт. Включи автоматический выбор и скачивание Java в Pinecone MC, если он ещё не настроен. Сборке нужна Java 8 x64.
 
