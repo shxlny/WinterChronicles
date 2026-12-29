@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 MODS = json.loads((ROOT / 'pack/mods.json').read_text('utf8'))
-OUT = ROOT / 'dist/WinterChronicles-0.3.0-alpha.zip'
+OUT = ROOT / 'dist/WinterChronicles-0.4.0-alpha.zip'
 
 
 def manifest(mods):
@@ -26,7 +26,7 @@ def manifest(mods):
         if set(mod['requires']) - mods.keys():
             raise ValueError(name)
         files.append(dict(projectID=mod['project'], fileID=mod['file'], required=True))
-    return dict(name='WinterChronicles', author='WinterChronicles', version='0.3.0-alpha',
+    return dict(name='WinterChronicles', author='WinterChronicles', version='0.4.0-alpha',
                 manifestType='minecraftModpack', manifestVersion=1, overrides='overrides',
                 minecraft=dict(version='1.7.10', modLoaders=[dict(id='forge-10.13.4.1614', primary=True)]),
                 files=files)

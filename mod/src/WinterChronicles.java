@@ -18,13 +18,14 @@ import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.util.Random;
 
-@Mod(modid="winterchronicles", name="WinterChronicles", version="0.3.0", acceptedMinecraftVersions="[1.7.10]")
+@Mod(modid="winterchronicles", name="WinterChronicles", version="0.4.0", acceptedMinecraftVersions="[1.7.10]")
 public final class WinterChronicles {
     private static final Gift GIFT = new Gift();
 
     @Mod.EventHandler
     public void init(FMLPreInitializationEvent event) {
         GameRegistry.registerItem(GIFT, "gift");
+        GameRegistry.registerWorldGenerator(new SnowCover(), Integer.MAX_VALUE);
         ResearchProgress.initialize();
         FMLCommonHandler.instance().bus().register(this);
     }

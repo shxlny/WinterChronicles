@@ -10,14 +10,14 @@ from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / 'run'
-TARGET = ROOT / 'dist/WinterChronicles-0.3.0.jar'
+TARGET = ROOT / 'dist/WinterChronicles-0.4.0.jar'
 FORGE = '1.7.10-10.13.4.1614-1.7.10'
 
 
 def fetch(name, url, sha):
     path = CACHE / name
     if not path.exists():
-        with urlopen(Request(url, headers={"User-Agent": "WinterChronicles-Build/0.3.0"}), timeout=90) as response:
+        with urlopen(Request(url, headers={"User-Agent": "WinterChronicles-Build/0.4.0"}), timeout=90) as response:
             data = response.read()
         if hashlib.sha256(data).hexdigest() != sha:
             raise ValueError(url)
