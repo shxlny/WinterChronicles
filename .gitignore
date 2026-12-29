@@ -1,0 +1,8 @@
+*.jar
+*.zip
+*.bundle
+dist/
+run/
+.gradle/
+build/
+__pycache__/

@@ -1,0 +1,148 @@
+{
+  "baubles": {
+    "project": 227083,
+    "file": 2224857,
+    "jar": "Baubles-1.7.10-1.0.1.10.jar",
+    "size": 95415,
+    "date": "2015-01-17",
+    "requires": []
+  },
+  "thaumcraft": {
+    "project": 223628,
+    "file": 2227552,
+    "jar": "Thaumcraft-1.7.10-4.2.3.5.jar",
+    "size": 12565807,
+    "date": "2015-02-17",
+    "requires": [
+      "baubles"
+    ]
+  },
+  "automagy": {
+    "project": 222153,
+    "file": 2285272,
+    "jar": "Automagy-1.7.10-0.28.2.jar",
+    "size": 6567165,
+    "date": "2016-03-04",
+    "requires": [
+      "thaumcraft"
+    ]
+  },
+  "thaumic-tinkerer": {
+    "project": 75598,
+    "file": 2232793,
+    "jar": "ThaumicTinkerer-2.5-1.7.10-164.jar",
+    "size": 2141043,
+    "date": "2015-04-04",
+    "requires": [
+      "thaumcraft"
+    ]
+  },
+  "thaumic-exploration": {
+    "project": 230969,
+    "file": 2263414,
+    "jar": "ThaumicExploration-1.7.10-1.1-53.jar",
+    "size": 1982603,
+    "date": "2015-10-21",
+    "requires": [
+      "thaumcraft"
+    ]
+  },
+  "industrial-craft": {
+    "project": 242638,
+    "file": 2353971,
+    "jar": "industrialcraft-2-2.2.827-experimental.jar",
+    "size": 5633941,
+    "date": "2016-12-09",
+    "requires": []
+  },
+  "applied-energistics-2": {
+    "project": 223794,
+    "file": 2296430,
+    "jar": "appliedenergistics2-rv3-beta-6.jar",
+    "size": 2924325,
+    "date": "2016-04-27",
+    "requires": []
+  },
+  "buildcraft": {
+    "project": 61811,
+    "file": 2334985,
+    "jar": "buildcraft-7.1.18.jar",
+    "size": 2698098,
+    "date": "2016-10-08",
+    "requires": []
+  },
+  "forestry": {
+    "project": 59751,
+    "file": 2333823,
+    "jar": "forestry_1.7.10-4.2.16.64.jar",
+    "size": 3322286,
+    "date": "2016-10-02",
+    "requires": []
+  },
+  "railcraft": {
+    "project": 51195,
+    "file": 2299713,
+    "jar": "Railcraft_1.7.10-9.12.2.0.jar",
+    "size": 3724974,
+    "date": "2016-05-13",
+    "requires": []
+  },
+  "better-questing": {
+    "project": 238856,
+    "file": 2950244,
+    "jar": "BetterQuesting-3.0.328.jar",
+    "size": 1350443,
+    "date": "2020-05-07",
+    "requires": []
+  },
+  "better-questing-standard-expansion": {
+    "project": 238857,
+    "file": 2950287,
+    "jar": "StandardExpansion-3.0.181.jar",
+    "size": 386722,
+    "date": "2020-05-07",
+    "requires": [
+      "better-questing"
+    ]
+  },
+  "roguelike-dungeons": {
+    "project": 221585,
+    "file": 2294894,
+    "jar": "roguelike-1.7.10-1.5.0b.jar",
+    "size": 593789,
+    "date": "2016-04-19",
+    "requires": []
+  },
+  "antique-atlas": {
+    "project": 227795,
+    "file": 2454232,
+    "jar": "antiqueatlas-1.7.10-4.4.4.jar",
+    "size": 1135508,
+    "date": "2017-07-22",
+    "requires": []
+  },
+  "iron-chests": {
+    "project": 228756,
+    "file": 2230908,
+    "jar": "ironchest-1.7.10-6.0.62.742-universal.jar",
+    "size": 158104,
+    "date": "2015-03-22",
+    "requires": []
+  },
+  "inventory-tweaks": {
+    "project": 223094,
+    "file": 2210792,
+    "jar": "InventoryTweaks-1.59-dev-152.jar",
+    "size": 224461,
+    "date": "2014-08-06",
+    "requires": []
+  },
+  "bibliocraft": {
+    "project": 228027,
+    "file": 2423369,
+    "jar": "BiblioCraft[v1.11.7][MC1.7.10].jar",
+    "size": 5452316,
+    "date": "2017-05-22",
+    "requires": []
+  }
+}
