@@ -67,7 +67,7 @@ class Pack(unittest.TestCase):
         build()
         with ZipFile(OUT) as pack:
             jars = [name for name in pack.namelist() if name.endswith('.jar')]
-            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.2.0.jar'])
+            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.3.0.jar'])
             with ZipFile(BytesIO(pack.read(jars[0]))) as mod:
                 self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
                 self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())

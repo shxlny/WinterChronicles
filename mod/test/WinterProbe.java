@@ -1,6 +1,11 @@
 package winterchronicles;
 
 import cpw.mods.fml.common.Mod;
+import net.minecraft.scoreboard.Scoreboard;
+import net.minecraft.scoreboard.IScoreObjectiveCriteria;
+import net.minecraft.scoreboard.ScoreObjective;
+import thaumcraft.api.research.ResearchCategories;
+import thaumcraft.common.lib.research.ResearchManager;
 import cpw.mods.fml.common.event.FMLServerStartedEvent;
 import cpw.mods.fml.common.gameevent.PlayerEvent;
 import net.minecraft.entity.player.EntityPlayerMP;
@@ -26,6 +31,20 @@ public class WinterProbe {
             throw new AssertionError("empty gift");
         if (CalendarRule.next(30, 2, 12) != 31 || CalendarRule.next(31, 12, 13) != 0 ||
             CalendarRule.next(1, 3, 2) != 0) throw new AssertionError("boundary");
+        Scoreboard board = p.func_96123_co();
+        for (String id : ResearchProgress.KEYS.stringPropertyNames()) {
+            String key = ResearchProgress.KEYS.getProperty(id);
+            if (ResearchCategories.getResearch(key) == null) throw new AssertionError(key);
+        }
+        ScoreObjective objective = board.func_96518_b("wcR305");
+        if (objective == null) objective = board.func_96535_a("wcR305", IScoreObjectiveCriteria.field_96641_b);
+        ResearchProgress.sync(p);
+        if (board.func_96529_a(p.func_70005_c_(), objective).func_96652_c() != 0)
+            throw new AssertionError("unexpected NITOR");
+        ResearchManager.completeResearchUnsaved(p.func_70005_c_(), "NITOR");
+        ResearchProgress.sync(p);
+        if (board.func_96529_a(p.func_70005_c_(), objective).func_96652_c() != 1)
+            throw new AssertionError("NITOR missing");
         System.out.println("WINTER_PROBE_OK");
     }
 }
