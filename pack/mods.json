@@ -5,7 +5,8 @@
     "jar": "Baubles-1.7.10-1.0.1.10.jar",
     "size": 95415,
     "date": "2015-01-17",
-    "requires": []
+    "requires": [],
+    "sha256": "05ae8f11b8f9012ebebbf179227b010829739c6284e30da5dd3db220ee682f8a"
   },
   "thaumcraft": {
     "project": 223628,
@@ -15,7 +16,8 @@
     "date": "2015-02-17",
     "requires": [
       "baubles"
-    ]
+    ],
+    "sha256": "3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be"
   },
   "automagy": {
     "project": 222153,
@@ -25,7 +27,8 @@
     "date": "2016-03-04",
     "requires": [
       "thaumcraft"
-    ]
+    ],
+    "sha256": "4c1d78e0adee1754675d93ffbadc8c9fe205710cb77538b953e57810f9528efc"
   },
   "thaumic-tinkerer": {
     "project": 75598,
@@ -35,7 +38,8 @@
     "date": "2015-04-04",
     "requires": [
       "thaumcraft"
-    ]
+    ],
+    "sha256": "7aeb6d77a24c96a05324ba22c34b5a682d468daf8adf3c8540136b417f4727f1"
   },
   "thaumic-exploration": {
     "project": 230969,
@@ -45,7 +49,8 @@
     "date": "2015-10-21",
     "requires": [
       "thaumcraft"
-    ]
+    ],
+    "sha256": "ac85715fdf40a162d4b360b962a14d64a373535d002c04e4b24dfa51aeaa4b01"
   },
   "industrial-craft": {
     "project": 242638,
@@ -53,7 +58,8 @@
     "jar": "industrialcraft-2-2.2.827-experimental.jar",
     "size": 5633941,
     "date": "2016-12-09",
-    "requires": []
+    "requires": [],
+    "sha256": "2c7a4d5ea98f286c84b591c0f4efad564b1dd74a7779d043475794884a3d1ca8"
   },
   "applied-energistics-2": {
     "project": 223794,
@@ -61,7 +67,8 @@
     "jar": "appliedenergistics2-rv3-beta-6.jar",
     "size": 2924325,
     "date": "2016-04-27",
-    "requires": []
+    "requires": [],
+    "sha256": "0ec8cd1ede7f7bbbf73030eba8b06ebcc0583045ff4cc9aec080b1736581da71"
   },
   "buildcraft": {
     "project": 61811,
@@ -69,7 +76,8 @@
     "jar": "buildcraft-7.1.18.jar",
     "size": 2698098,
     "date": "2016-10-08",
-    "requires": []
+    "requires": [],
+    "sha256": "9795ce722b8ade04d59bdc3ff02e779a601e90528ad271938a5ed0aecd1bb45e"
   },
   "forestry": {
     "project": 59751,
@@ -77,7 +85,8 @@
     "jar": "forestry_1.7.10-4.2.16.64.jar",
     "size": 3322286,
     "date": "2016-10-02",
-    "requires": []
+    "requires": [],
+    "sha256": "bdebf1569584106c11e8ab137ddaf2ab10c2b3c1c8f1be0020b5c7dbb2ca2135"
   },
   "railcraft": {
     "project": 51195,
@@ -85,7 +94,8 @@
     "jar": "Railcraft_1.7.10-9.12.2.0.jar",
     "size": 3724974,
     "date": "2016-05-13",
-    "requires": []
+    "requires": [],
+    "sha256": "20d3c6ab0961545853207d263132788dde7198e9b9856a3abcd289c05691d1d5"
   },
   "better-questing": {
     "project": 238856,
@@ -93,7 +103,8 @@
     "jar": "BetterQuesting-3.0.328.jar",
     "size": 1350443,
     "date": "2020-05-07",
-    "requires": []
+    "requires": [],
+    "sha256": "1be0bdcdeb916d1a47d4cc89a4c3accddf58329b60b58baeddc06f41c156d363"
   },
   "better-questing-standard-expansion": {
     "project": 238857,
@@ -103,7 +114,8 @@
     "date": "2020-05-07",
     "requires": [
       "better-questing"
-    ]
+    ],
+    "sha256": "ee25aa11d3fd1cda5e8a1366591fe4d3a917136b866b173e0505410c55b99ffb"
   },
   "roguelike-dungeons": {
     "project": 221585,
@@ -111,7 +123,8 @@
     "jar": "roguelike-1.7.10-1.5.0b.jar",
     "size": 593789,
     "date": "2016-04-19",
-    "requires": []
+    "requires": [],
+    "sha256": "21dc2a1752540f8d09a6f332020c60c5a8e3b6170fed16e083b7340ec8ec367f"
   },
   "antique-atlas": {
     "project": 227795,
@@ -119,7 +132,8 @@
     "jar": "antiqueatlas-1.7.10-4.4.4.jar",
     "size": 1135508,
     "date": "2017-07-22",
-    "requires": []
+    "requires": [],
+    "sha256": "b5f254eca8a77b11a0f62acde7a5f883baf750b626c785df835f03de2a2d4220"
   },
   "iron-chests": {
     "project": 228756,
@@ -127,7 +141,8 @@
     "jar": "ironchest-1.7.10-6.0.62.742-universal.jar",
     "size": 158104,
     "date": "2015-03-22",
-    "requires": []
+    "requires": [],
+    "sha256": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b"
   },
   "inventory-tweaks": {
     "project": 223094,
@@ -135,7 +150,8 @@
     "jar": "InventoryTweaks-1.59-dev-152.jar",
     "size": 224461,
     "date": "2014-08-06",
-    "requires": []
+    "requires": [],
+    "sha256": "03aa8f9a012c2a34748648b8556c4391ca985bce744c4a589001c222f978ba04"
   },
   "bibliocraft": {
     "project": 228027,
@@ -143,6 +159,25 @@
     "jar": "BiblioCraft[v1.11.7][MC1.7.10].jar",
     "size": 5452316,
     "date": "2017-05-22",
-    "requires": []
+    "requires": [],
+    "sha256": "6c6cdba3b5fc7ceedb4441063d41482b0ee0736dd7354931dc599ec1de1f33ef"
+  },
+  "codechickencore": {
+    "project": 222213,
+    "file": 3293859,
+    "jar": "CodeChickenCore-1.7.10-1.0.7.48-universal.jar",
+    "size": 143985,
+    "requires": [],
+    "sha256": "98b33b39c05e83fe76d7bfedda76db686acccd53c0e996c11da75838b15a1399"
+  },
+  "notenoughitems": {
+    "project": 222211,
+    "file": 2302312,
+    "jar": "NotEnoughItems-1.7.10-1.0.5.120-universal.jar",
+    "size": 513136,
+    "requires": [
+      "codechickencore"
+    ],
+    "sha256": "3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c"
   }
 }

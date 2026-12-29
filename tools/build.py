@@ -7,7 +7,7 @@ from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 MODS = json.loads((ROOT / 'pack/mods.json').read_text('utf8'))
-OUT = ROOT / 'dist/WinterChronicles-0.1.0-alpha.zip'
+OUT = ROOT / 'dist/WinterChronicles-0.1.1-alpha.zip'
 
 
 def manifest(mods):
@@ -24,7 +24,7 @@ def manifest(mods):
         if set(mod['requires']) - mods.keys():
             raise ValueError(name)
         files.append(dict(projectID=mod['project'], fileID=mod['file'], required=True))
-    return dict(name='WinterChronicles', author='WinterChronicles', version='0.1.0-alpha',
+    return dict(name='WinterChronicles', author='WinterChronicles', version='0.1.1-alpha',
                 manifestType='minecraftModpack', manifestVersion=1, overrides='overrides',
                 minecraft=dict(version='1.7.10', modLoaders=[dict(id='forge-10.13.4.1614', primary=True)]),
                 files=files)
@@ -49,8 +49,13 @@ def build():
 def audit(folder):
     errors = []
     for mod in MODS.values():
-        path = folder / mod['jar']
-        if not path.is_file() or path.stat().st_size != mod['size']:
+        paths = [base / mod['jar'] for base in (folder, folder / '1.7.10')
+                 if (base / mod['jar']).is_file()]
+        if len(paths) != 1:
+            errors.append(mod['jar'] + ' (missing or duplicate)')
+            continue
+        path = paths[0]
+        if path.stat().st_size != mod['size'] or hashlib.sha256(path.read_bytes()).hexdigest() != mod['sha256']:
             errors.append(path.name)
         else:
             with ZipFile(path) as jar:
@@ -58,7 +63,7 @@ def audit(folder):
                     errors.append(path.name)
     if errors:
         raise SystemExit('Missing or damaged: ' + ', '.join(errors))
-    print('Size and CRC OK:', len(MODS))
+    print('SHA-256 and CRC OK:', len(MODS))
 
 
 if __name__ == '__main__':

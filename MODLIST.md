@@ -21,10 +21,14 @@
 [`InventoryTweaks-1.59-dev-152.jar`](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks/files/2210792) | 2014-08-06 | —
 [`BiblioCraft[v1.11.7][MC1.7.10].jar`](https://www.curseforge.com/minecraft/mc-mods/bibliocraft/files/2423369) | 2017-05-22 | —
 
+[CodeChickenCore 1.0.7.48](https://www.curseforge.com/minecraft/mc-mods/codechickencore/files/3293859) | — | CodeChickenLib 1.1.3.141
+[NEI 1.0.5.120](https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2302312) | — | CodeChickenCore
+
+[CodeChickenLib](https://chickenbones.net/maven/codechicken/CodeChickenLib/1.7.10-1.1.3.141/CodeChickenLib-1.7.10-1.1.3.141-universal.jar) ставится отдельно через tools/prepare.py по HTTPS. Версия указана в dependencies.info CodeChickenCore. SHA-256 закреплён в скрипте. Damage Indicators и Dynamic Lights оставлены для клиентских тестов.
+
 ## Очередь проверки
 
 - Ядро 2014–2016. Исключения по дате публикации — исправления BiblioCraft и Antique Atlas 2017 года и парные выпуски Better Questing 3 и Standard Expansion 2020 года под старую игру. Их выбрали для совместного теста редактора и заданий. AE2 rv3 beta и Inventory Tweaks dev требуют проверки переноса вещей в нестандартных GUI.
-- [NEI 1.0.5.120](https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2302312) и [CodeChickenCore 1.0.7.48](https://www.curseforge.com/minecraft/mc-mods/codechickencore/files/3293859) добавить после проверки установки CodeChickenLib без старых HTTP-загрузчиков. Damage Indicators и Dynamic Lights тестировать только на клиенте.
 - [Biomes O’ Plenty 2.1.0.2027](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty/files/2308122) проверить на новом мире до постоянного сохранения. Сравнить плотность структур Chocolate Quest и Roguelike Dungeons. Для Mystcraft проверить ID измерений, для Mo’ Creatures — Custom Mob Spawner и появление существ в новых биомах.
 - Thaumic Horizons, Thaumic Bases, Witching Gadgets, Gadomancy вводить по одному. Проверить вкладки исследований, уникальность ключей и доступность рецептов без исключённых модов. Для Witching Gadgets проверить Traveller’s Gear.
 - Advanced Solar Panels, GraviSuite и Electro-Magic Tools проверить на API IC2 827, зарядке и разрядке. До этого измерить скорость первой генерации EU. Для Forestry и IC2 сравнить частоту меди и олова, при дублировании оставить один генератор каждой руды.
