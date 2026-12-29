@@ -14,7 +14,7 @@ COMPONENTS = (
     ('net.minecraftforge', '10.13.4.1614', 'ab431a472e8195aeaf34c7a4e1243ba1da8c143f56599a0d7a2b03cbdd38f23b'),
 )
 SOURCE = Path(__file__).with_name('pinecone-recovery')
-OUT = DEST.with_name(DEST.stem + '-Recovery.zip')
+OUT = DEST.with_name(DEST.stem + '-Recovery-v2.zip')
 
 
 def write(archive, name, data):

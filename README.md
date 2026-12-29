@@ -20,10 +20,12 @@ Minecraft 1.7.10 и Forge 10.13.4.1614 указаны в архиве. Оба з
 
 ### Локальный профиль для ошибки метаданных
 
-Если оба зеркала дают ту же ошибку, скачай набор восстановления и распакуй весь архив в отдельную папку. [Набор для Pinecone MC](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Recovery.zip)
+Если оба зеркала дают ту же ошибку, скачай набор восстановления и распакуй весь архив в отдельную папку. [Набор для Pinecone MC](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/releases/WinterChronicles-0.5.1-alpha-PineconeMC-Recovery-v2.zip)
 
 1. Запусти в распакованной папке `Prepare-WinterChronicles.cmd`. Он скачает 33 зависимости с CDN CurseForge и сайта автора CodeChickenLib, сверит размеры и SHA-512 и создаст `WinterChronicles-0.5.1-Pinecone-READY.zip`.
 2. В Pinecone MC выбери «Добавить экземпляр» → «Импорт» и укажи получившийся `READY.zip`. Затем запусти новый экземпляр WinterChronicles под Java 8 x64.
+
+Если первая версия набора остановилась на BiblioCraft, замени `prepare.ps1` в уже распакованной папке и снова запусти `Prepare-WinterChronicles.cmd`. Скрипт продолжит загрузку, используя проверенные файлы из `downloads`. [Обновлённый prepare.ps1](https://raw.githubusercontent.com/shxlny/WinterChronicles/main/tools/pinecone-recovery/prepare.ps1)
 
 В новом профиле уже находятся локальные описания Minecraft 1.7.10, Forge 10.13.4.1614 и LWJGL 2 из зеркала Pinecone. На первом старте лаунчер скачает файлы игры и библиотеки. Старые экземпляры и общие настройки лаунчера сохраняются.
 
