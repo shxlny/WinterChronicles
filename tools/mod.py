@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,7 +17,7 @@ FORGE = '1.7.10-10.13.4.1614-1.7.10'
 def fetch(name, url, sha):
     path = CACHE / name
     if not path.exists():
-        with urlopen(url, timeout=90) as response:
+        with urlopen(Request(url, headers={"User-Agent": "WinterChronicles-Build/0.2.0"}), timeout=90) as response:
             data = response.read()
         if hashlib.sha256(data).hexdigest() != sha:
             raise ValueError(url)
