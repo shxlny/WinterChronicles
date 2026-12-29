@@ -77,7 +77,7 @@ public final class WinterChronicles {
         saved.func_74768_a("wcDate", today);
         data.func_74782_a("PlayerPersisted", saved);
         give(player, new ItemStack(GIFT, day == 31 ? 5 : day % 7 == 0 ? 2 : 1));
-        player.func_145747_a(new ChatComponentText("§bЗимний календарь §f• День " + day + " из 31. Открой подарок правой кнопкой!"));
+        if (player.field_71135_a != null) player.func_145747_a(new ChatComponentText("§bЗимний календарь §f• День " + day + " из 31. Открой подарок правой кнопкой!"));
     }
 
     @SubscribeEvent
@@ -85,7 +85,7 @@ public final class WinterChronicles {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof EntityPlayerMP)) return;
         EntityPlayerMP player = (EntityPlayerMP) event.player;
         World world = player.field_70170_p;
-        if (player.field_70173_aa % 12000 != 0 || !player.func_70089_S() ||
+        if (player.field_71135_a == null || player.field_70173_aa % 12000 != 0 || !player.func_70089_S() ||
             world.field_73012_v.nextInt(3) != 0) return;
         if (world.field_73012_v.nextBoolean()) {
             player.func_145747_a(new ChatComponentText("§bСнежный переполох! Лови снежки."));

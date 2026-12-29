@@ -1,0 +1,125 @@
+[
+  {
+    "themeID": "winterchronicles:frost",
+    "themeName": "Зимний вечер",
+    "themeParent": "betterquesting:light",
+    "textures": {
+      "betterquesting:panel_main": {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "winterchronicles:textures/gui/frost.png",
+        "bounds": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "padding": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "sliceMode": 2
+      },
+      "betterquesting:panel_inner": {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "winterchronicles:textures/gui/frost.png",
+        "bounds": [
+          32,
+          0,
+          32,
+          32
+        ],
+        "padding": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "sliceMode": 2
+      },
+      "betterquesting:btn_normal_0": {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "winterchronicles:textures/gui/frost.png",
+        "bounds": [
+          64,
+          0,
+          32,
+          32
+        ],
+        "padding": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "sliceMode": 2
+      },
+      "betterquesting:btn_normal_1": {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "winterchronicles:textures/gui/frost.png",
+        "bounds": [
+          96,
+          0,
+          32,
+          32
+        ],
+        "padding": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "sliceMode": 2
+      },
+      "betterquesting:btn_normal_2": {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "winterchronicles:textures/gui/frost.png",
+        "bounds": [
+          128,
+          0,
+          32,
+          32
+        ],
+        "padding": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "sliceMode": 2
+      }
+    },
+    "colors": {
+      "betterquesting:text_main": {
+        "colorType": "betterquesting:color_static",
+        "color": "FFE6F7FF"
+      },
+      "betterquesting:text_header": {
+        "colorType": "betterquesting:color_static",
+        "color": "FFFFE3A0"
+      },
+      "betterquesting:quest_line_locked": {
+        "colorType": "betterquesting:color_static",
+        "color": "FF607C94"
+      },
+      "betterquesting:quest_line_unlocked": {
+        "colorType": "betterquesting:color_static",
+        "color": "FF94DBFF"
+      },
+      "betterquesting:quest_line_pending": {
+        "colorType": "betterquesting:color_static",
+        "color": "FFFFB75E"
+      },
+      "betterquesting:quest_line_complete": {
+        "colorType": "betterquesting:color_static",
+        "color": "FF76E8AA"
+      },
+      "betterquesting:gui_divider": {
+        "colorType": "betterquesting:color_static",
+        "color": "FFCC995B"
+      }
+    },
+    "lines": {}
+  }
+]

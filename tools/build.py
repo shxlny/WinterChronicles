@@ -3,11 +3,13 @@ import hashlib
 import json
 import sys
 from pathlib import Path
+from mod import compile_mod, TARGET
+import quests
 from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 MODS = json.loads((ROOT / 'pack/mods.json').read_text('utf8'))
-OUT = ROOT / 'dist/WinterChronicles-0.1.1-alpha.zip'
+OUT = ROOT / 'dist/WinterChronicles-0.2.0-alpha.zip'
 
 
 def manifest(mods):
@@ -24,7 +26,7 @@ def manifest(mods):
         if set(mod['requires']) - mods.keys():
             raise ValueError(name)
         files.append(dict(projectID=mod['project'], fileID=mod['file'], required=True))
-    return dict(name='WinterChronicles', author='WinterChronicles', version='0.1.1-alpha',
+    return dict(name='WinterChronicles', author='WinterChronicles', version='0.2.0-alpha',
                 manifestType='minecraftModpack', manifestVersion=1, overrides='overrides',
                 minecraft=dict(version='1.7.10', modLoaders=[dict(id='forge-10.13.4.1614', primary=True)]),
                 files=files)
@@ -32,9 +34,13 @@ def manifest(mods):
 
 def build():
     data = manifest(MODS)
+    compile_mod()
+    if json.loads(quests.OUT.read_text("utf8")) != quests.generate():
+        raise ValueError("Run python tools/quests.py")
     OUT.parent.mkdir(exist_ok=True)
     with ZipFile(OUT, 'w') as archive:
         archive.writestr(ZipInfo('manifest.json'), json.dumps(data, indent=2))
+        archive.writestr(ZipInfo('overrides/mods/' + TARGET.name), TARGET.read_bytes())
         for file in sorted((ROOT / 'pack/overrides').rglob('*')):
             if file.is_file():
                 if file.suffix.lower() not in {'.txt', '.json', '.cfg', '.lang', '.mcmeta'}:
@@ -67,6 +73,7 @@ def audit(folder):
 
 
 if __name__ == '__main__':
-    build()
     if len(sys.argv) > 1:
         audit(Path(sys.argv[1]))
+    else:
+        build()

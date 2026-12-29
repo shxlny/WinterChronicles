@@ -1,0 +1,5999 @@
+{
+  "build:8": "3.0.328",
+  "format:8": "2.0.0",
+  "questDatabase:9": {
+    "0:10": {
+      "questID:3": 1,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "У окна",
+          "desc:8": "Поставь верстак у окна. За работой будет видно, когда начнёт темнеть.",
+          "icon:10": {
+            "id:8": "minecraft:crafting_table",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:crafting_table",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "1:10": {
+      "questID:3": 2,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Печное дело",
+          "desc:8": "Сложи печь из восьми блоков булыжника. Первое полено можно пережечь на уголь.",
+          "icon:10": {
+            "id:8": "minecraft:furnace",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        1
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:furnace",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "2:10": {
+      "questID:3": 3,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Свет в конце штольни",
+          "desc:8": "На пути в шахту ставь факелы справа. На обратном пути держись левой стены.",
+          "icon:10": {
+            "id:8": "minecraft:torch",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        2
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:torch",
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "3:10": {
+      "questID:3": 4,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "За красной пылью",
+          "desc:8": "Прихвати железную кирку. Каменная испортит редстоуновую руду.",
+          "icon:10": {
+            "id:8": "minecraft:iron_pickaxe",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        3
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:iron_pickaxe",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "4:10": {
+      "questID:3": 5,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ещё пять минут",
+          "desc:8": "Для кровати подойдёт шерсть разных цветов. Поставь её подальше от наружной стены.",
+          "icon:10": {
+            "id:8": "minecraft:bed",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:bed",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "5:10": {
+      "questID:3": 6,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Место для варежек",
+          "desc:8": "Собери два сундука. Один оставь у двери для разгрузки после похода.",
+          "icon:10": {
+            "id:8": "minecraft:chest",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        5
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:chest",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "6:10": {
+      "questID:3": 7,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "За водой",
+          "desc:8": "Согни три железных слитка в ведро. Два похода к реке обеспечат дом водой.",
+          "icon:10": {
+            "id:8": "minecraft:bucket",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        6
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:bucket",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "7:10": {
+      "questID:3": 8,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Дорожный паёк",
+          "desc:8": "Девять колосьев дадут три буханки. Оставь семена для следующего урожая.",
+          "icon:10": {
+            "id:8": "minecraft:bread",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        7
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:bread",
+              "Count:3": 3,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "8:10": {
+      "questID:3": 11,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ёлочка, расти",
+          "desc:8": "Найди саженец ели. Для высокой ели посади четыре саженца квадратом.",
+          "icon:10": {
+            "id:8": "minecraft:sapling",
+            "Count:3": 1,
+            "Damage:2": 1,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:sapling",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "9:10": {
+      "questID:3": 12,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Шары на ветках",
+          "desc:8": "Красная и жёлтая шерсть хорошо видны среди хвои. Повесь шары в шахматном порядке.",
+          "icon:10": {
+            "id:8": "minecraft:wool",
+            "Count:3": 1,
+            "Damage:2": 14,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        11
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:wool",
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:wool",
+              "Count:3": 1,
+              "Damage:2": 4,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "10:10": {
+      "questID:3": 13,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Звезда на макушке",
+          "desc:8": "Соедини четыре горсти светопыли. Спрячь опору за верхней веткой.",
+          "icon:10": {
+            "id:8": "minecraft:glowstone",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        12
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:glowstone",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "11:10": {
+      "questID:3": 14,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Двое у ворот",
+          "desc:8": "Поставь по два снежных блока друг на друга. Заверши каждого стража тыквой.",
+          "icon:10": {
+            "id:8": "minecraft:snow",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        13
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:snow",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:pumpkin",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "12:10": {
+      "questID:3": 15,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Печенье к полуночи",
+          "desc:8": "Положи какао между двумя снопами пшеницы. Одной партии хватит на компанию.",
+          "icon:10": {
+            "id:8": "minecraft:cookie",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:cookie",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "13:10": {
+      "questID:3": 16,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Бабушкин рецепт",
+          "desc:8": "Смешай тыкву, яйцо и сахар. Попробуй поставить рядом с кухней маленький огород.",
+          "icon:10": {
+            "id:8": "minecraft:pumpkin_pie",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        15
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:pumpkin_pie",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "14:10": {
+      "questID:3": 17,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Гости на пороге",
+          "desc:8": "Собери молоко в три ведра. Поставленный торт можно разделить с друзьями.",
+          "icon:10": {
+            "id:8": "minecraft:cake",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        16
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:cake",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "15:10": {
+      "questID:3": 18,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Праздничный залп",
+          "desc:8": "Добавь звёздочку к бумаге и пороху для цветной вспышки. Запускай на улице.",
+          "icon:10": {
+            "id:8": "minecraft:fireworks",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        17
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:fireworks",
+              "Count:3": 3,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "16:10": {
+      "questID:3": 61,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Шорох за дверью",
+          "desc:8": "Одолей трёх зомби. Проверь тёмные углы под крышей.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Zombie",
+          "required:3": 3,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "17:10": {
+      "questID:3": 62,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "За сугробом",
+          "desc:8": "Спрячься за углом и дождись, пока три лучника по очереди подойдут поближе.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        61
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Skeleton",
+          "required:3": 3,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "18:10": {
+      "questID:3": 63,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Зимняя пряжа",
+          "desc:8": "Трёх пауков проще встретить на равнине. Нить пригодится для лука.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        62
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Spider",
+          "required:3": 3,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "19:10": {
+      "questID:3": 64,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Не тот фейерверк",
+          "desc:8": "Уложи двух криперов с расстояния. Побереги фундамент мастерской.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        63
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Creeper",
+          "required:3": 2,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "20:10": {
+      "questID:3": 65,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Метка на карте",
+          "desc:8": "Захвати карту и запасной компас. Стрелка укажет на мировую точку появления.",
+          "icon:10": {
+            "id:8": "minecraft:compass",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:compass",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:map",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "21:10": {
+      "questID:3": 66,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Через перевал",
+          "desc:8": "Загляни в сундуки подземелья. Если повезёт, домой вернёшься верхом.",
+          "icon:10": {
+            "id:8": "minecraft:saddle",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        65
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:saddle",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "22:10": {
+      "questID:3": 67,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Неприкосновенный запас",
+          "desc:8": "Оберни яблоко восемью слитками золота. Держи в быстром доступе.",
+          "icon:10": {
+            "id:8": "minecraft:golden_apple",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        66
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:golden_apple",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "23:10": {
+      "questID:3": 68,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Не смотри вверх",
+          "desc:8": "Сделай двухблочный навес и победи двух странников.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        67
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Enderman",
+          "required:3": 2,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "24:10": {
+      "questID:3": 161,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Чернильная мастерская",
+          "desc:8": "Собери смеситель чернил. Перед путешествием приготовь книгу возвращения.",
+          "icon:10": {
+            "id:8": "Mystcraft:BlockInkMixer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Mystcraft:BlockInkMixer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "25:10": {
+      "questID:3": 162,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Обратный билет",
+          "desc:8": "Создай несвязанную книгу. Привяжи её в безопасном месте дома.",
+          "icon:10": {
+            "id:8": "Mystcraft:unlinkedbook",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        161
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Mystcraft:unlinkedbook",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "26:10": {
+      "questID:3": 163,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Читальный зал",
+          "desc:8": "Установи подставку под книгу. Так её не придётся искать на полу после перехода.",
+          "icon:10": {
+            "id:8": "Mystcraft:BlockBookstand",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        162
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Mystcraft:BlockBookstand",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "27:10": {
+      "questID:3": 164,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Переплётчик",
+          "desc:8": "Приготовь переплётный станок. Не открывай новый мир без готового пути назад.",
+          "icon:10": {
+            "id:8": "Mystcraft:BlockBookBinder",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        163
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Mystcraft:BlockBookBinder",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "28:10": {
+      "questID:3": 21,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Полка с секретом",
+          "desc:8": "Коснись книжной полки жезлом с железными наконечниками. Книгу сохрани.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumonomicon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemThaumonomicon",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "29:10": {
+      "questID:3": 22,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Иней под лупой",
+          "desc:8": "Сделай таумометр. Начни с камня, воды и земли, затем попробуй изучить лёд.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumometer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        21
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemThaumometer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "30:10": {
+      "questID:3": 23,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Северное сияние",
+          "desc:8": "Надень очки откровения. Найди узел ауры и отметь его координаты.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemGoggles",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        22
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemGoggles",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "31:10": {
+      "questID:3": 24,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ледяное дыхание",
+          "desc:8": "Изучи ледяной набалдашник. Для испытания отойди от домашних животных.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusFrost",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        23
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusFrost",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "32:10": {
+      "questID:3": 25,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Кабинет",
+          "desc:8": "Поставь два стола вплотную. Чернильница превратит их в рабочее место исследователя.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockTable",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockTable",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "33:10": {
+      "questID:3": 26,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Стеклянная кладовая",
+          "desc:8": "Собери банку для эссенции. Оставь место под табличку с аспектом.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockJar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        25
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockJar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "34:10": {
+      "questID:3": 27,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "По трубам",
+          "desc:8": "Приготовь обычную трубу для эссенции. Не смешивай линии разных аспектов.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockTube",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        26
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockTube",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "35:10": {
+      "questID:3": 28,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Соломенный помощник",
+          "desc:8": "Создай соломенного голема. До установки подготовь колокольчик для разметки точек работы.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemGolemPlacer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        27
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemGolemPlacer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "36:10": {
+      "questID:3": 121,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тихий свет",
+          "desc:8": "Сделай белую сальную свечу для стола. Прибереги ещё несколько для алтаря.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockCandle",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockCandle",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "37:10": {
+      "questID:3": 122,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Посылка сквозь стену",
+          "desc:8": "Подготовь магическое зеркало. Свяжи пару перед установкой второго зеркала.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockMirror",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        121
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockMirror",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "38:10": {
+      "questID:3": 123,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Карманная почта",
+          "desc:8": "Привяжи ручное зеркало к домашнему. Проверь отправку на одном булыжнике.",
+          "icon:10": {
+            "id:8": "Thaumcraft:HandMirror",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        122
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:HandMirror",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "39:10": {
+      "questID:3": 124,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Короткий путь",
+          "desc:8": "Изучи переносную дыру. Испытай её на безопасной стене над землёй.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusPortableHole",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        123
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusPortableHole",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "40:10": {
+      "questID:3": 125,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Сиреневая кирка",
+          "desc:8": "Выплавь таум-металл в тигле. Сохрани новую кирку до первой проверки.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemPickThaumium",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemPickThaumium",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "41:10": {
+      "questID:3": 126,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Шахта под снегом",
+          "desc:8": "Изучи кирку огня. Проверь результат на одной железной руде.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemPickaxeElemental",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        125
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemPickaxeElemental",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "42:10": {
+      "questID:3": 127,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Лесной ветер",
+          "desc:8": "Собери топор потока. Испытай его на отдельной ели подальше от дома.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemAxeElemental",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        126
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemAxeElemental",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "43:10": {
+      "questID:3": 128,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Сугробы прочь",
+          "desc:8": "Подготовь лопату землероя для расчистки места под мастерскую.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemShovelElemental",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        127
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemShovelElemental",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "44:10": {
+      "questID:3": 221,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Чехол для набалдашников",
+          "desc:8": "Собери сумку для сменных набалдашников.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusPouch",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusPouch",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "45:10": {
+      "questID:3": 222,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Вглубь горы",
+          "desc:8": "Подготовь набалдашник раскопок. Начинай с горизонтального туннеля.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusExcavation",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        221
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusExcavation",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "46:10": {
+      "questID:3": 223,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Оттепель",
+          "desc:8": "Изучи огненный набалдашник. Держи его подальше от деревянных построек.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusFire",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        222
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusFire",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "47:10": {
+      "questID:3": 224,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Защита мастерской",
+          "desc:8": "Изучи защитный набалдашник. Проверь его на собственном блоке в стороне от общих проходов.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusWarding",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        223
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusWarding",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "48:10": {
+      "questID:3": 31,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Янтарные капли",
+          "desc:8": "Поищи оранжевые пятна на гевее. Сними смолу краником, оставив дерево расти.",
+          "icon:10": {
+            "id:8": "IC2:itemHarz",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemHarz",
+              "Count:3": 3,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "49:10": {
+      "questID:3": 32,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "На медной дорожке",
+          "desc:8": "Изолируй медные провода резиной. На первую схему понадобится шесть проводов.",
+          "icon:10": {
+            "id:8": "IC2:itemPartCircuit",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        31
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemPartCircuit",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "50:10": {
+      "questID:3": 33,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Первый ток",
+          "desc:8": "Собери генератор. Для проверки достаточно угля и соседней машины.",
+          "icon:10": {
+            "id:8": "IC2:blockGenerator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        32
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:blockGenerator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "51:10": {
+      "questID:3": 34,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Запас на ночь",
+          "desc:8": "Подключи энергохранитель низкого напряжения. Сторону с точкой направь к потребителю.",
+          "icon:10": {
+            "id:8": "IC2:blockElectric",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        33
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:blockElectric",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "52:10": {
+      "questID:3": 35,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ударная работа",
+          "desc:8": "Приготовь кузнечный молот. Используй его для первой партии пластин.",
+          "icon:10": {
+            "id:8": "IC2:itemToolForgeHammer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemToolForgeHammer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "53:10": {
+      "questID:3": 36,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тонкая работа",
+          "desc:8": "Новые кусачки превратят пластины в провода. Сравни выход с металлоформером.",
+          "icon:10": {
+            "id:8": "IC2:itemToolCutter",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        35
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemToolCutter",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "54:10": {
+      "questID:3": 37,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Двойная выгода",
+          "desc:8": "Поставь дробитель между сундуком с рудой и печью. Проверь выход на железе.",
+          "icon:10": {
+            "id:8": "IC2:blockMachine",
+            "Count:3": 1,
+            "Damage:2": 3,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        36
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:blockMachine",
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "55:10": {
+      "questID:3": 38,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Без растопки",
+          "desc:8": "Запитай электропечь. Теперь уголь нужен только генератору.",
+          "icon:10": {
+            "id:8": "IC2:blockMachine",
+            "Count:3": 1,
+            "Damage:2": 2,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        37
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:blockMachine",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "56:10": {
+      "questID:3": 131,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Без потерь",
+          "desc:8": "Собери гаечный ключ. Перед демонтажем проверь шанс сохранения механизма.",
+          "icon:10": {
+            "id:8": "IC2:itemToolWrench",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemToolWrench",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "57:10": {
+      "questID:3": 132,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Под давлением",
+          "desc:8": "Установи компрессор. Сжатые пластины пригодятся для продвинутых механизмов.",
+          "icon:10": {
+            "id:8": "IC2:blockMachine",
+            "Count:3": 1,
+            "Damage:2": 5,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        131
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:blockMachine",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "58:10": {
+      "questID:3": 133,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Вторая плата",
+          "desc:8": "Улучши схему лазуритом, светопылью и красной пылью.",
+          "icon:10": {
+            "id:8": "IC2:itemPartCircuitAdv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        132
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemPartCircuitAdv",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "59:10": {
+      "questID:3": 134,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Над крышами",
+          "desc:8": "Собери электрический ранец. Первое испытание проведи над водой.",
+          "icon:10": {
+            "id:8": "IC2:itemArmorJetpackElectric",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        133
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "IC2:itemArmorJetpackElectric",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "60:10": {
+      "questID:3": 41,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тихий улей",
+          "desc:8": "Возьми новый сачок Forestry к ближайшему дикому улью. Оставь рядом цветы.",
+          "icon:10": {
+            "id:8": "Forestry:scoop",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Forestry:scoop",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "61:10": {
+      "questID:3": 42,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Первые жильцы",
+          "desc:8": "Подбери принцессу и трутня. Сверь климат пасеки с местом, где жил рой.",
+          "icon:10": {
+            "id:8": "Forestry:beePrincessGE",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        41
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Forestry:beePrincessGE",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "Forestry:beeDroneGE",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "62:10": {
+      "questID:3": 43,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Соты к чаю",
+          "desc:8": "Дождись первых медовых сот. Если пчёлы не работают, проверь погоду и освещение.",
+          "icon:10": {
+            "id:8": "Forestry:beeCombs",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        42
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Forestry:beeCombs",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "63:10": {
+      "questID:3": 44,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Двойной выход",
+          "desc:8": "Прокрути соты в центрифуге. Прибереги воск для свечей.",
+          "icon:10": {
+            "id:8": "Forestry:beeswax",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        43
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Forestry:beeswax",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "Forestry:honeyDrop",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "64:10": {
+      "questID:3": 45,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Кристалл под током",
+          "desc:8": "Поставь зарядник AE2. Один заряженный кристалл поможет получить изменчивые кристаллы.",
+          "icon:10": {
+            "id:8": "appliedenergistics2:tile.BlockCharger",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "appliedenergistics2:tile.BlockCharger",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "65:10": {
+      "questID:3": 46,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Печатный цех",
+          "desc:8": "Собери высекатель. Формы для процессоров поищи внутри метеоритов.",
+          "icon:10": {
+            "id:8": "appliedenergistics2:tile.BlockInscriber",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        45
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "appliedenergistics2:tile.BlockInscriber",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "66:10": {
+      "questID:3": 47,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Переходник",
+          "desc:8": "Собери приёмщик энергии. Подведи питание со стороны мастерской.",
+          "icon:10": {
+            "id:8": "appliedenergistics2:tile.BlockEnergyAcceptor",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        46
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "appliedenergistics2:tile.BlockEnergyAcceptor",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "67:10": {
+      "questID:3": 48,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Архив",
+          "desc:8": "Установи накопитель. Для работы по сети подготовь ячейку и терминал.",
+          "icon:10": {
+            "id:8": "appliedenergistics2:tile.BlockDrive",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        47
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "appliedenergistics2:tile.BlockDrive",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "68:10": {
+      "questID:3": 141,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Самотёк",
+          "desc:8": "Направь воронку в сундук. Подай сигнал красного камня, чтобы остановить подачу.",
+          "icon:10": {
+            "id:8": "minecraft:hopper",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:hopper",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "69:10": {
+      "questID:3": 142,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Выдача по одному",
+          "desc:8": "Сделай выбрасыватель. Одно нажатие кнопки выдаст один предмет.",
+          "icon:10": {
+            "id:8": "minecraft:dropper",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        141
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "allowCraft:1": 1,
+          "allowSmelt:1": 1,
+          "taskID:8": "bq_standard:crafting",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:dropper",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "70:10": {
+      "questID:3": 143,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Склад заполнен",
+          "desc:8": "Поставь компаратор за сундуком. Чем больше запас, тем сильнее сигнал.",
+          "icon:10": {
+            "id:8": "minecraft:comparator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        142
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:comparator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "71:10": {
+      "questID:3": 144,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Сигнальная лампа",
+          "desc:8": "Выведи индикатор заполнения на фасад мастерской.",
+          "icon:10": {
+            "id:8": "minecraft:redstone_lamp",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        143
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:redstone_lamp",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "72:10": {
+      "questID:3": 51,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Два мастера",
+          "desc:8": "Положи рядом новый ключ и таумометр. Попробуй изучить генератор.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumometer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemThaumometer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "IC2:itemToolWrench",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "73:10": {
+      "questID:3": 52,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Два вида тока",
+          "desc:8": "Приготовь электрический набалдашник и схему. Для испытания выбери пустую площадку.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusShock",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        51
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:FocusShock",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "IC2:itemPartCircuit",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "74:10": {
+      "questID:3": 53,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Хрустальная линия",
+          "desc:8": "Собери красный кристалл Automagy и компаратор. Проверь передачу сигнала по стене.",
+          "icon:10": {
+            "id:8": "Automagy:blockRedcrystal",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        52
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Automagy:blockRedcrystal",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:comparator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "75:10": {
+      "questID:3": 54,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "На дальний конец",
+          "desc:8": "Положи рядом усилитель Automagy и повторитель. Сравни дальность двух линий.",
+          "icon:10": {
+            "id:8": "Automagy:blockRedcrystalAmp",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        53
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Automagy:blockRedcrystalAmp",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:repeater",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "76:10": {
+      "questID:3": 55,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Два потока",
+          "desc:8": "Собери банку и воронку. Раздели линии предметов и эссенции цветной шерстью.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockJar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockJar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:hopper",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "77:10": {
+      "questID:3": 56,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Изоляция",
+          "desc:8": "Приготовь резину и трубу. Проложи электрическую линию этажом ниже алхимической.",
+          "icon:10": {
+            "id:8": "Thaumcraft:blockTube",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        55
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:blockTube",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "IC2:itemRubber",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "78:10": {
+      "questID:3": 57,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Маленький мастер",
+          "desc:8": "Подготовь соломенного голема и его верстак. Оставь перед станком свободное место.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemGolemPlacer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        56
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Thaumcraft:ItemGolemPlacer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "Automagy:blockGolemWorkbench",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "79:10": {
+      "questID:3": 58,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Начальник смены",
+          "desc:8": "Изучи управление големами в Automagy. Начни с одного рабочего места.",
+          "icon:10": {
+            "id:8": "Automagy:blockGolemTaskmaster",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        57
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "Automagy:blockGolemTaskmaster",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "80:10": {
+      "questID:3": 151,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Перо с аккумулятором",
+          "desc:8": "Изучи электрические письменные принадлежности в разделе Electro-Magic Tools.",
+          "icon:10": {
+            "id:8": "EMT:ElectricScribingTools",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "EMT:ElectricScribingTools",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "81:10": {
+      "questID:3": 152,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Свет в лаборатории",
+          "desc:8": "Собери электрические очки и проверь их заряд перед вылазкой.",
+          "icon:10": {
+            "id:8": "EMT:ElectricGogglesRevealing",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        151
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "EMT:ElectricGogglesRevealing",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "82:10": {
+      "questID:3": 153,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "На зимней трассе",
+          "desc:8": "Подготовь электрические ботинки путешественника. Испытай их на ровной дороге.",
+          "icon:10": {
+            "id:8": "EMT:ElectricBootsTraveller",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        152
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "EMT:ElectricBootsTraveller",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "83:10": {
+      "questID:3": 154,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Снежный патруль",
+          "desc:8": "Объедини защиту наноброни и удобство ботинок путешественника.",
+          "icon:10": {
+            "id:8": "EMT:NanoBootsTraveller",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        153
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "EMT:NanoBootsTraveller",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "84:10": {
+      "questID:3": 71,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Горячие каникулы",
+          "desc:8": "Выдержи бой с четырьмя ифритами. Возьми снежки и приготовь укрытие.",
+          "icon:10": {
+            "id:8": "minecraft:iron_sword",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "taskID:8": "bq_standard:hunt",
+          "target:8": "Blaze",
+          "required:3": 4,
+          "subtypes:1": 1
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "85:10": {
+      "questID:3": 72,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Аптека",
+          "desc:8": "Собери варочную стойку. Запасись стеклом и поставь рядом источник воды.",
+          "icon:10": {
+            "id:8": "minecraft:brewing_stand",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        71
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:brewing_stand",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "86:10": {
+      "questID:3": 73,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "В поисках крепости",
+          "desc:8": "Приготовь четыре ока. Следи за направлением полёта и подбирай уцелевшие.",
+          "icon:10": {
+            "id:8": "minecraft:ender_eye",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        72
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:ender_eye",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "87:10": {
+      "questID:3": 74,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Сувенир из Края",
+          "desc:8": "Первый трофей острова можно снять поршнем. В группе передавайте его по очереди.",
+          "icon:10": {
+            "id:8": "minecraft:dragon_egg",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        73
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:dragon_egg",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "88:10": {
+      "questID:3": 75,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Зимняя библиотека",
+          "desc:8": "Оставь два алмаза на стол зачарований, остальные пригодятся для инструментов.",
+          "icon:10": {
+            "id:8": "minecraft:diamond",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:diamond",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:obsidian",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "minecraft:book",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "89:10": {
+      "questID:3": 76,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Пятнадцать полок",
+          "desc:8": "Оставь между столом и полками один блок воздуха. Снег и факелы убери.",
+          "icon:10": {
+            "id:8": "minecraft:enchanting_table",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        75
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:enchanting_table",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:bookshelf",
+              "Count:3": 15,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "90:10": {
+      "questID:3": 77,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Последний штрих",
+          "desc:8": "Собери наковальню и дай любимому инструменту своё имя.",
+          "icon:10": {
+            "id:8": "minecraft:anvil",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        76
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:anvil",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "91:10": {
+      "questID:3": 78,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Полярная звезда",
+          "desc:8": "Добудь звезду Нижнего мира и сделай маяк. Оставь над ним чистое небо.",
+          "icon:10": {
+            "id:8": "minecraft:beacon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        77
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:beacon",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "92:10": {
+      "questID:3": 81,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ужин на двоих",
+          "desc:8": "Найди в NEI деревянный стол из мебели мистера Крэя. Оставь место с двух сторон.",
+          "icon:10": {
+            "id:8": "cfm:ItemTableWood",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemTableWood",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "93:10": {
+      "questID:3": 82,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Место у окна",
+          "desc:8": "Подвинь пару деревянных стульев к столу. Попробуй сесть на каждый.",
+          "icon:10": {
+            "id:8": "cfm:ItemChairWood",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        81
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemChairWood",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "94:10": {
+      "questID:3": 83,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Стеклянное угощение",
+          "desc:8": "Поставь банку для печенья на кухне. Наполни её перед приходом гостей.",
+          "icon:10": {
+            "id:8": "cfm:ItemCookieJar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        82
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemCookieJar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "95:10": {
+      "questID:3": 84,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тёплый круг",
+          "desc:8": "Собери настольную лампу. Подбери уголок для вечернего чтения.",
+          "icon:10": {
+            "id:8": "cfm:ItemLamp",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        83
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemLamp",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "96:10": {
+      "questID:3": 85,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Ель в гостиной",
+          "desc:8": "Найди праздничную ёлку в NEI. Примерь её в комнате с высоким потолком.",
+          "icon:10": {
+            "id:8": "cfm:itemTree",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:itemTree",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "97:10": {
+      "questID:3": 86,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Красная упаковка",
+          "desc:8": "Приготовь красный подарок из мебельного мода. Положи в него что-нибудь полезное для друга.",
+          "icon:10": {
+            "id:8": "cfm:ItemPresentRed",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        85
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemPresentRed",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "98:10": {
+      "questID:3": 87,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тайный сосед",
+          "desc:8": "Второй свёрток будет зелёным. Договорись с друзьями открыть их одновременно.",
+          "icon:10": {
+            "id:8": "cfm:ItemPresentGreen",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        86
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemPresentGreen",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "99:10": {
+      "questID:3": 88,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Новогодняя почта",
+          "desc:8": "Поставь у входа почтовый ящик. Оставь рядом табличку с адресом.",
+          "icon:10": {
+            "id:8": "cfm:ItemMailBox",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        87
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemMailBox",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "100:10": {
+      "questID:3": 89,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Крыша шале",
+          "desc:8": "Собери плотницкий молоток. Испытай его на отдельном образце ската.",
+          "icon:10": {
+            "id:8": "CarpentersBlocks:itemCarpentersHammer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "CarpentersBlocks:itemCarpentersHammer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "101:10": {
+      "questID:3": 90,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Резные наличники",
+          "desc:8": "Подготовь долото плотника. Подбери орнамент для окон.",
+          "icon:10": {
+            "id:8": "CarpentersBlocks:itemCarpentersChisel",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        89
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "CarpentersBlocks:itemCarpentersChisel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "102:10": {
+      "questID:3": 91,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Вечер у камина",
+          "desc:8": "Сделай диван. Оставь негорючую полосу перед камином.",
+          "icon:10": {
+            "id:8": "cfm:ItemCouch",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        90
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemCouch",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "103:10": {
+      "questID:3": 92,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Журнальный столик",
+          "desc:8": "Собери низкий стол из дерева. Оставь проход между столиком и диваном.",
+          "icon:10": {
+            "id:8": "cfm:ItemCoffeeTableWood",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "preRequisites:11": [
+        91
+      ],
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 1,
+          "taskID:8": "bq_standard:retrieval",
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "cfm:ItemCoffeeTableWood",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "id:8": "winterchronicles:gift",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    }
+  },
+  "questLines:9": {
+    "0:10": {
+      "lineID:3": 0,
+      "order:3": 0,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Первые заморозки",
+          "desc:8": "Всё для первой ночёвки. Предметы остаются у тебя.",
+          "icon:10": {
+            "id:8": "minecraft:torch",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 1,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 2,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 3,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 4,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 5,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 6,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 7,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 8,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "1:10": {
+      "lineID:3": 1,
+      "order:3": 1,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Новогодние хлопоты",
+          "desc:8": "Укрась дом и накрой стол, даже если на улице лето.",
+          "icon:10": {
+            "id:8": "winterchronicles:gift",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 11,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 12,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 13,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 14,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 15,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 16,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 17,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 18,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "2:10": {
+      "lineID:3": 2,
+      "order:3": 2,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Зимняя охота",
+          "desc:8": "Ночная вылазка по желанию. Добычу сдавать не нужно.",
+          "icon:10": {
+            "id:8": "minecraft:bow",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 61,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 62,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 63,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 64,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 65,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 66,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 67,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 68,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 161,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 162,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 163,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 164,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "3:10": {
+      "lineID:3": 3,
+      "order:3": 3,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Тайны тауматургии",
+          "desc:8": "Первые опыты, алхимия и зачарованные инструменты.",
+          "icon:10": {
+            "id:8": "Thaumcraft:ItemThaumonomicon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 21,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 22,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 23,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 24,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 25,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 26,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 27,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 28,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 121,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 122,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 123,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 124,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "12:10": {
+          "id:3": 125,
+          "x:3": 16,
+          "y:3": 178,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "13:10": {
+          "id:3": 126,
+          "x:3": 70,
+          "y:3": 178,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "14:10": {
+          "id:3": 127,
+          "x:3": 124,
+          "y:3": 178,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "15:10": {
+          "id:3": 128,
+          "x:3": 178,
+          "y:3": 178,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "16:10": {
+          "id:3": 221,
+          "x:3": 16,
+          "y:3": 232,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "17:10": {
+          "id:3": 222,
+          "x:3": 70,
+          "y:3": 232,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "18:10": {
+          "id:3": 223,
+          "x:3": 124,
+          "y:3": 232,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "19:10": {
+          "id:3": 224,
+          "x:3": 178,
+          "y:3": 232,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "4:10": {
+      "lineID:3": 4,
+      "order:3": 4,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Промышленная революция",
+          "desc:8": "От первой смолы до электрического ранца.",
+          "icon:10": {
+            "id:8": "IC2:blockGenerator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 31,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 32,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 33,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 34,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 35,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 36,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 37,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 38,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 131,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 132,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 133,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 134,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "5:10": {
+      "lineID:3": 5,
+      "order:3": 5,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Автоматизация",
+          "desc:8": "Собери мастерскую, в которой найдётся место и пчёлам, и цифровому складу.",
+          "icon:10": {
+            "id:8": "minecraft:hopper",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 41,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 42,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 43,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 44,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 45,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 46,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 47,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 48,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 141,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 142,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 143,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 144,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "6:10": {
+      "lineID:3": 6,
+      "order:3": 6,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Магия и технологии",
+          "desc:8": "Соедини находки из двух мастерских. Нужные вещи останутся у тебя.",
+          "icon:10": {
+            "id:8": "Thaumcraft:FocusShock",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 51,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 52,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 53,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 54,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 55,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 56,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 57,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 58,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 151,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 152,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 153,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 154,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "7:10": {
+      "lineID:3": 7,
+      "order:3": 7,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Великие достижения",
+          "desc:8": "Для тех, кто задержался до весны.",
+          "icon:10": {
+            "id:8": "minecraft:beacon",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 71,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 72,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 73,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 74,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 75,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 76,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 77,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 78,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "8:10": {
+      "lineID:3": 8,
+      "order:3": 8,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Дом к празднику",
+          "desc:8": "На каждый уголок найдётся маленький проект.",
+          "icon:10": {
+            "id:8": "cfm:itemTree",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          }
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 81,
+          "x:3": 16,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 82,
+          "x:3": 70,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 83,
+          "x:3": 124,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 84,
+          "x:3": 178,
+          "y:3": 16,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 85,
+          "x:3": 16,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 86,
+          "x:3": 70,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 87,
+          "x:3": 124,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 88,
+          "x:3": 178,
+          "y:3": 70,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 89,
+          "x:3": 16,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 90,
+          "x:3": 70,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 91,
+          "x:3": 124,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 92,
+          "x:3": 178,
+          "y:3": 124,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    }
+  },
+  "questSettings:10": {
+    "betterquesting:10": {
+      "pack_name:8": "WinterChronicles",
+      "pack_version:3": 2,
+      "party_enable:1": 1,
+      "editMode:1": 0,
+      "hardcore:1": 0
+    }
+  }
+}

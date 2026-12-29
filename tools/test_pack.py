@@ -45,3 +45,30 @@ class Pack(unittest.TestCase):
                 mod['sha256'] = '0' * 64
                 with self.assertRaises(SystemExit):
                     audit(root)
+
+    def test_book(self):
+        import json
+        import quests
+        book = quests.generate()
+        self.assertEqual(book, json.loads(quests.OUT.read_text('utf8')))
+        ids = {q['questID:3'] for q in book['questDatabase:9'].values()}
+        placed = [n['id:3'] for line in book['questLines:9'].values()
+                  for n in line['quests:9'].values()]
+        self.assertCountEqual(ids, placed)
+        self.assertNotIn('minecraft:air', json.dumps(book))
+        for q in book['questDatabase:9'].values():
+            task = q['tasks:9']['0:10']
+            self.assertFalse(task.get('consume:1'))
+            self.assertEqual('winterchronicles:gift', q['rewards:9']['0:10']['rewards:9']['0:10']['id:8'])
+
+    def test_archive(self):
+        from zipfile import ZipFile
+        from io import BytesIO
+        build()
+        with ZipFile(OUT) as pack:
+            jars = [name for name in pack.namelist() if name.endswith('.jar')]
+            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.2.0.jar'])
+            with ZipFile(BytesIO(pack.read(jars[0]))) as mod:
+                self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
+                self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())
+                self.assertEqual(mod.read('winterchronicles/WinterChronicles.class')[6:8], b'\x004')
