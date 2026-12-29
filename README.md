@@ -2,7 +2,13 @@
 
 Зимнее выживание на Minecraft 1.7.10 с Forge 10.13.4.1614 и Java 8. Сюжета нет. Развивай мастерскую IC2, исследуй Thaumcraft или укрась дом. Книга Better Questing содержит 208 заданий в 17 независимых разделах. На открытой суше Верхнего мира новые чанки сразу покрываются снегом в любой сезон. Подробности в [DESIGN.md](DESIGN.md).
 
-## Установка на Windows
+## Запуск в Pinecone MC
+
+1. Скачай `WinterChronicles-0.5.0-alpha-PineconeMC.mrpack` из [релиза на GitHub](https://github.com/shxlny/WinterChronicles/releases/tag/v0.5.0-alpha). Архив оставь в исходном виде.
+2. В Pinecone MC открой «Добавить сборку» → «Импорт», выбери скачанный файл и подтверди импорт. Лаунчер загрузит Forge, 32 мода и CodeChickenLib.
+3. Выбери WinterChronicles и нажми «Играть». Для первого запуска нужен настроенный аккаунт. Включи автоматический выбор и скачивание Java в Pinecone MC, если он ещё не настроен. Сборке нужна Java 8 x64.
+
+## Импорт в CurseForge на Windows
 1. Скачай профиль WinterChronicles-0.5.0-alpha.zip из чата или собери его по инструкции ниже. Архив исходников GitHub не подходит для импорта.
 2. В CurseForge → Minecraft → Import выбери ZIP профиля без распаковки. Для сплошного снежного покрова создай новый мир. В старом сохранении снежными будут впервые созданные чанки.
 3. **До первого запуска** открой каталог профиля через меню CurseForge. Установи CodeChickenLib одним из двух способов.
@@ -32,6 +38,6 @@ py -3 tools/build.py
 py -3 -m unittest discover -s tools
 ```
 
-Укажи реальную папку JDK. Linux использует WC_JDK или run/jdk. Скрипт проверяет SHA-256 Forge, официальных клиента и сервера Minecraft, SpecialSource, IC2 и Thaumcraft, компилирует мод с именами SRG и создаёт JAR и ZIP в dist. Нужен интернет при первой сборке. Сторонние JAR остаются в локальном кеше run. Для проверки экспорта книги после остановки тестового мира выполни `py -3 tools/verify_world.py "D:\Minecraft\world"`.
+Укажи реальную папку JDK. Linux использует WC_JDK или run/jdk. Скрипт проверяет SHA-256 Forge, официальных клиента и сервера Minecraft, SpecialSource, IC2 и Thaumcraft, компилирует мод с именами SRG и создаёт JAR и ZIP в dist. Нужен интернет при первой сборке. Сторонние JAR остаются в локальном кеше run. Для экспорта архива Pinecone MC запусти `py -3 tools/pinecone.py`. Для проверки экспорта книги после остановки тестового мира выполни `py -3 tools/verify_world.py "D:\Minecraft\world"`.
 
 [Результаты проверок и ограничения](PROGRESS.md) · [Моды и источники](MODLIST.md)
