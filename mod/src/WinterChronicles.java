@@ -22,7 +22,7 @@ import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.util.Random;
 
-@Mod(modid="winterchronicles", name="WinterChronicles", version="0.5.0", acceptedMinecraftVersions="[1.7.10]",
+@Mod(modid="winterchronicles", name="WinterChronicles", version="0.5.1", acceptedMinecraftVersions="[1.7.10]",
         dependencies="required-after:IC2;required-after:Thaumcraft")
 public final class WinterChronicles {
     private static final Gift GIFT = new Gift();

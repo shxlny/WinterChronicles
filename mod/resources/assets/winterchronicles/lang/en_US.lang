@@ -17,4 +17,4 @@ tc.research_name.WC_AURORA_LANTERN=Aurora Lantern
 tc.research_text.WC_AURORA_LANTERN=Aurora in glass
 wc.research.star.page=Nitor suggested a way to hold light. On an arcane worktable, surround a snowball with glowstone dust and add Air and Order vis.<BR>Place the two stars by a window or in the branches of a spruce. They glow without fuel.
 wc.research.aurora.page=Put a frost star on the central pedestal. Alternate two glass blocks and two gold ingots on symmetric pedestals.<BR>Prepare 8 Light and 4 Cold essentia. The lantern shines brighter than a star and needs no wires.
-wc.calendar.login=§bAdvent Calendar §f• Day  of . Right-click your gift to open it.
+wc.calendar.login=§bAdvent Calendar §f• Day %s of %s. Right-click your gift to open it.

@@ -67,13 +67,19 @@ class Pack(unittest.TestCase):
         build()
         with ZipFile(OUT) as pack:
             jars = [name for name in pack.namelist() if name.endswith('.jar')]
-            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.5.0.jar'])
+            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.5.1.jar'])
             with ZipFile(BytesIO(pack.read(jars[0]))) as mod:
                 self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
                 self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())
                 self.assertNotIn('winterchronicles/SnowCoverProbe.class', mod.namelist())
                 self.assertNotIn('winterchronicles/FestiveContentProbe.class', mod.namelist())
                 self.assertIn('winterchronicles/CalendarScreen.class', mod.namelist())
+                for lang in ('ru_RU', 'en_US'):
+                    locale = mod.read('assets/winterchronicles/lang/' + lang + '.lang').decode()
+                    line = next(row for row in locale.splitlines() if row.startswith('wc.calendar.login='))
+                    rendered = line % (7, 31)
+                    self.assertIn('7', rendered)
+                    self.assertIn('31', rendered)
                 self.assertIn('assets/winterchronicles/textures/blocks/electric_garland_on.png', mod.namelist())
                 self.assertEqual(mod.read('winterchronicles/WinterChronicles.class')[6:8], b'\x004')
 
@@ -96,7 +102,7 @@ class Pack(unittest.TestCase):
         from zipfile import ZipFile
         build()
         with ZipFile(OUT) as pack:
-            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.5.0.jar'))) as mod:
+            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.5.1.jar'))) as mod:
                 rows = mod.read('wc-research.properties').decode('ascii').splitlines()
         keys = dict(row.split('=') for row in rows)
         self.assertEqual(keys['wcR305'], 'NITOR')
