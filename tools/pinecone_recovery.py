@@ -85,7 +85,7 @@ def build_recovery():
             components.append({'uid': uid, 'version': version, 'important': uid == 'net.minecraft'})
             write(profile, f'patches/{uid}.json', data)
         write(profile, 'mmc-pack.json', json.dumps({'formatVersion': 1, 'components': components}, indent=2))
-        write(profile, 'instance.cfg', 'InstanceType=OneSix\nname=WinterChronicles 0.5.1\n'
+        write(profile, 'instance.cfg', 'InstanceType=OneSix\nname=WinterChronicles 0.6.0\n'
               'OverrideMemory=true\nMinMemAlloc=512\nMaxMemAlloc=4096\n')
         for name in original.namelist():
             if name.startswith('overrides/'):

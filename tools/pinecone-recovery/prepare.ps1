@@ -82,7 +82,7 @@ try {
         [IO.File]::Copy($cached, $output)
     }
 
-    $basename = 'WinterChronicles-0.5.1-Pinecone-READY'
+    $basename = 'WinterChronicles-0.6.0-Pinecone-READY'
     $result = Join-Path $KitFolder ($basename + '.zip')
     $suffix = 2
     while ([IO.File]::Exists($result)) {
