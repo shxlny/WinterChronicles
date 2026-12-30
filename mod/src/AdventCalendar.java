@@ -50,6 +50,8 @@ final class AdventCalendar extends Item {
     }
 
     public static class ServerGui implements IGuiHandler {
+        public void installFont() {}
+
         @Override
         public Object getServerGuiElement(int id, EntityPlayer player, World world, int x, int y, int z) {
             return id == GUI_ID ? new CalendarContainer() : null;

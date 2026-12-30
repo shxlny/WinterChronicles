@@ -22,7 +22,7 @@ import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.util.Random;
 
-@Mod(modid="winterchronicles", name="WinterChronicles", version="0.5.1", acceptedMinecraftVersions="[1.7.10]",
+@Mod(modid="winterchronicles", name="WinterChronicles", version="0.6.0", acceptedMinecraftVersions="[1.7.10]",
         dependencies="required-after:IC2;required-after:Thaumcraft")
 public final class WinterChronicles {
     private static final Gift GIFT = new Gift();
@@ -47,6 +47,7 @@ public final class WinterChronicles {
         FestiveBlocks.recipes();
         calendar.registerRecipe();
         FestiveResearch.register();
+        calendarGui.installFont();
     }
 
     private static void give(EntityPlayer player, ItemStack stack) {
@@ -102,7 +103,10 @@ public final class WinterChronicles {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof EntityPlayerMP)) return;
         EntityPlayerMP player = (EntityPlayerMP) event.player;
         World world = player.field_70170_p;
-        if (player.field_70173_aa % 60 == 0) ResearchProgress.sync(player);
+        if (player.field_70173_aa % 60 == 0) {
+            ResearchProgress.sync(player);
+            FairProgress.sync(player);
+        }
         if (player.field_71135_a == null || player.field_70173_aa % 12000 != 0 || !player.func_70089_S() ||
             world.field_73012_v.nextInt(3) != 0) return;
         if (world.field_73012_v.nextBoolean()) {

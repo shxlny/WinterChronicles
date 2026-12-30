@@ -59,7 +59,42 @@ class Pack(unittest.TestCase):
         for q in book['questDatabase:9'].values():
             task = q['tasks:9']['0:10']
             self.assertFalse(task.get('consume:1'))
-            self.assertEqual('winterchronicles:gift', q['rewards:9']['0:10']['rewards:9']['0:10']['id:8'])
+            self.assertTrue(q['rewards:9']['0:10']['rewards:9'])
+        quests_by_id = {q['questID:3']: q for q in book['questDatabase:9'].values()}
+        self.assertEqual('OR', quests_by_id[577]['properties:10']['betterquesting:10']['questLogic:8'])
+        self.assertEqual([575, 576], quests_by_id[577]['preRequisites:11'])
+        self.assertEqual('wcF_feast', quests_by_id[580]['tasks:9']['0:10']['scoreName:8'])
+        self.assertEqual(2, len(quests_by_id[554]['tasks:9']))
+
+    def test_routes(self):
+        import quests
+        book = quests.generate()
+        parents = {q['questID:3']: q['preRequisites:11'] for q in book['questDatabase:9'].values()}
+        for page in book['questLines:9'].values():
+            nodes = {n['id:3']: (n['x:3'] + n['sizeX:3'] / 2, n['y:3'] + n['sizeY:3'] / 2)
+                     for n in page['quests:9'].values()}
+            for key, (x, y) in nodes.items():
+                for src in parents[key]:
+                    if src not in nodes:
+                        continue
+                    dx, dy = nodes[src][0] - x, nodes[src][1] - y
+                    for other, (u, v) in nodes.items():
+                        if other in (key, src):
+                            continue
+                        t = ((u - x) * dx + (v - y) * dy) / (dx * dx + dy * dy)
+                        if 0 < t < 1:
+                            self.assertGreaterEqual(max(abs(x + t*dx - u), abs(y + t*dy - v)), 14,
+                                                    (src, key, other))
+
+    def test_font(self):
+        import quests
+        rows = (quests.ROOT / 'mod/resources/wc-cyrillic.txt').read_text('utf8').splitlines()
+        alphabet = 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ'
+        self.assertCountEqual([row[0] for row in rows], alphabet + alphabet.lower())
+        for row in rows:
+            letter, width, *pixels = row.split()
+            self.assertEqual(len(pixels), 8, letter)
+            self.assertTrue(0 < max(int(bits, 16) for bits in pixels) < 2 ** int(width))
 
     def test_archive(self):
         from zipfile import ZipFile
@@ -67,7 +102,7 @@ class Pack(unittest.TestCase):
         build()
         with ZipFile(OUT) as pack:
             jars = [name for name in pack.namelist() if name.endswith('.jar')]
-            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.5.1.jar'])
+            self.assertEqual(jars, ['overrides/mods/WinterChronicles-0.6.0.jar'])
             with ZipFile(BytesIO(pack.read(jars[0]))) as mod:
                 self.assertIn('assets/winterchronicles/bq_themes.json', mod.namelist())
                 self.assertNotIn('winterchronicles/WinterProbe.class', mod.namelist())
@@ -102,7 +137,7 @@ class Pack(unittest.TestCase):
         from zipfile import ZipFile
         build()
         with ZipFile(OUT) as pack:
-            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.5.1.jar'))) as mod:
+            with ZipFile(BytesIO(pack.read('overrides/mods/WinterChronicles-0.6.0.jar'))) as mod:
                 rows = mod.read('wc-research.properties').decode('ascii').splitlines()
         keys = dict(row.split('=') for row in rows)
         self.assertEqual(keys['wcR305'], 'NITOR')
@@ -110,5 +145,7 @@ class Pack(unittest.TestCase):
         scores = {q['tasks:9']['0:10']['scoreName:8']
                   for q in quests.generate()['questDatabase:9'].values()
                   if 'scoreName:8' in q['tasks:9']['0:10']}
-        self.assertEqual(scores, set(keys))
+        self.assertEqual({k for k in scores if k.startswith('wcR')}, set(keys))
+        self.assertEqual(scores - set(keys), {'wcF_' + name for name in
+            ('camp', 'post', 'lamp', 'street', 'shop', 'arch', 'tea', 'feast')})
         self.assertTrue(all(len(key) <= 16 for key in scores))
